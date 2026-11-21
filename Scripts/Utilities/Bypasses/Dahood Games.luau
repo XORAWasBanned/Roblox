@@ -1,5 +1,5 @@
-local GameData = loadstring(game:HttpGet("https://raw.githubusercontent.com/XORAWasBanned/Roblox/refs/heads/main/Scripts/Utilities%20/Others%20/Game%20Information%20Fetcher.luau", true))() 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/XORAWasBanned/Roblox/refs/heads/main/Scripts/Utilities%20/Bypasses/Adonis.luau", true))() 
+local GameData = loadstring(game:HttpGet("https://raw.githubusercontent.com/XORAWasBanned/Roblox/refs/heads/main/Scripts/Utilities/Others/Game%20Information%20Fetcher.luau", true))() 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/XORAWasBanned/Roblox/refs/heads/main/Scripts/Utilities/Bypasses/Adonis.luau", true))() 
 
 local Name = (GameData.Name:lower():gsub("%b()", ""):gsub("%b[]", ""):gsub("%b{}", ""):gsub("%b<>", ""):gsub("%s+", ""):gsub("%W", ""))
 
