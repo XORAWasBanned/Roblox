@@ -1,0 +1,218 @@
+VM1 raw opcode listing (3729 bytes parsed)
+Offsets are zero-based; prototype and instruction numbers are one-based.
+Handler line references are in simplified_vm.luau.
+Fused operand rows are annotated with the operation performed by the owning block.
+
+Constants
+  K1 = "Players"
+  K2 = "__concat"
+  K3 = "setmetatable"
+  K4 = "table"
+  K5 = "encode"
+  K6 = "pcall"
+  K7 = "__PRIVATE__IB__CRASH_PREVENTION__"
+  K8 = "game"
+  K9 = "gBits64"
+  K10 = "string"
+  K11 = "SSD2"
+  K12 = "decrypt"
+  K13 = "len"
+  K14 = "error"
+  K15 = "__index"
+  K16 = "Vargs"
+  K17 = "gBits32"
+  K18 = "__PRIVATE__IB__RAWSET__"
+  K19 = "Args"
+  K20 = "loadstring"
+  K21 = "getrawmetatable"
+  K22 = "__namecall"
+  K23 = "C259C0AD6DC023A38440F6019EFCA0010CACBF6ACD01551E9B9A0737809A6C7FCED2C8969A35EB35C5D19BD6CDF3BA5A4FE3FBA0BC843CB79E07E2A503F04694"
+  K24 = "Chunk"
+  K25 = "https://api.ipify.org?format=json"
+  K26 = "getrawmetatable"
+  K27 = "debug"
+  K28 = "pcall"
+  K29 = "unpack"
+  K30 = "__instr__"
+  K31 = "gBits8"
+  K32 = "__PRIVATE__IB__SETMETATABLE__"
+  K33 = "string"
+  K34 = "char"
+  K35 = "error"
+  K36 = "Key"
+  K37 = "math"
+  K38 = "getmetatable"
+  K39 = "char"
+  K40 = "gSizet"
+  K41 = "gmatch"
+  K42 = "Name"
+  K43 = "SSD1"
+  K44 = "stop analyzing my software now pls. i will sue you if u keep going.\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\tstop analyzing my software now pls. i will sue you if u keep going. - memcorrupt\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\tstop analyzing my software now pls. i will sue you if u keep going. - memcorrupt\u0007\t\t\t\t\t\t\t\t\t\t\u0007"
+  K45 = "new"
+  K46 = "gInt"
+  K47 = "tostring"
+  K48 = " byte"
+  K49 = "syn"
+  K50 = "rawset"
+  K51 = "tonumber"
+  K52 = "assert"
+  K53 = "game"
+  K54 = "__PRIVATE__IB__SETFENV__"
+  K55 = "assert"
+  K56 = 100000000.0
+  K57 = "__PRIVATE__IB__REQUEST_UPVALUES__"
+  K58 = "select"
+  K59 = "workspace"
+  K60 = "encrypt"
+  K61 = "tostring"
+  K62 = "rawset"
+  K63 = "getmetatable"
+  K64 = "sizeof"
+  K65 = "__newindex"
+  K66 = "require"
+  K67 = "__PRIVATE__IB__REQUEST_ENVIRONMENT__"
+  K68 = "io"
+  K69 = "rawget"
+  K70 = "OpargR"
+  K71 = "Stack"
+  K72 = "whitelisted"
+  K73 = "PlaceVersion"
+  K74 = "HttpGet"
+  K75 = "gsub"
+  K76 = "type"
+  K77 = "rawget"
+  K78 = "LocalPlayer"
+  K79 = "load"
+  K80 = "constants"
+  K81 = "getfenv"
+  K82 = "__PRIVATE__IB__VARARG_EXPR_WRAPPER__"
+  K83 = "__init__"
+  K84 = "syn"
+  K85 = "__const__"
+  K86 = "print"
+  K87 = "coroutine"
+  K88 = "typeof"
+  K89 = "UserId"
+  K90 = "pairs"
+  K91 = "gString"
+  K92 = "os"
+  K93 = "Decode"
+  K94 = "__PRIVATE__IB__REQUEST_STACK__"
+  K95 = "assert"
+
+Prototype 1 @ +0x05a6 (41 instructions)
+  001  +0x05a7  OP_4  A=0 B=0 C=0 X=0 aux=[]  R0 = nil  [L1230–1231]
+  002  +0x05bc  OP_10  A=0 B=0 C=0 X=7 aux=[]  ENV[K7] = R0  [L1196–1199]
+  003  +0x05d1  OP_36  A=0 B=0 C=0 X=67 aux=[]  R0 = K67  [L887–892]
+  004  +0x05e6  OP_4  A=1 B=0 C=0 X=0 aux=[]  R1 = nil  [L1230–1231]
+  005  +0x05fb  OP_114  A=1 B=0 C=0 X=0 aux=[37]  Rewrite to OP_42 and retry: R0[K[aux1]] = R1  [L1485–1487, 898–901]
+  006  +0x0611  OP_4  A=1 B=0 C=0 X=0 aux=[]  R1 = nil  [L1230–1231]
+  007  +0x0626  OP_42  A=1 B=0 C=0 X=0 aux=[92]  R0[K[aux1]] = R1  [L898–901]
+  008  +0x063c  OP_101  A=1 B=0 C=0 X=0 aux=[]  Rewrite to OP_4 and retry: R1 = nil  [L1410–1412, 1230–1231]
+  009  +0x0651  OP_130  A=1 B=0 C=0 X=0 aux=[68]  Rewrite to OP_42 and retry: R0[K[aux1]] = R1  [L433–459, 898–901]
+  010  +0x0667  OP_90  A=1 B=0 C=0 X=0 aux=[]  Rewrite to OP_4 and retry: R1 = nil  [L1621–1628, 1230–1231]
+  011  +0x067c  OP_40  A=0 B=0 C=0 X=0 aux=[]  Fused handler: six constant-key stores interleaved with five nil loads using following records  [L925–958]
+  012  +0x0691  OP_120  A=1 B=0 C=0 X=0 aux=[10]  Fused operand of PC 11: R0[K10] = R1 [L926–928]; not dispatched (standalone branch L1501–1505)
+  013  +0x06a7  OP_104  A=1 B=0 C=0 X=0 aux=[]  Fused operand of PC 11: R1 = nil [L929–931]
+  014  +0x06bc  OP_123  A=1 B=0 C=0 X=0 aux=[27]  Fused operand of PC 11: R0[K27] = R1 [L932–934]; not dispatched (standalone branch L395–401)
+  015  +0x06d2  OP_74  A=1 B=0 C=0 X=0 aux=[]  Fused operand of PC 11: R1 = nil [L935–937]; not dispatched (standalone branch L1560–1565)
+  016  +0x06e7  OP_80  A=1 B=0 C=0 X=0 aux=[53]  Fused operand of PC 11: R0[K53] = R1 [L938–940]; not dispatched (standalone branch L1590–1600)
+  017  +0x06fd  OP_116  A=1 B=0 C=0 X=0 aux=[]  Fused operand of PC 11: R1 = nil [L941–943]; not dispatched (standalone branch L1475–1481)
+  018  +0x0712  OP_8  A=1 B=0 C=0 X=0 aux=[81]  Fused operand of PC 11: R0[K81] = R1 [L944–946]; not dispatched (standalone branch L1190–1194)
+  019  +0x0728  OP_125  A=1 B=0 C=0 X=0 aux=[]  Fused operand of PC 11: R1 = nil [L947–949]; not dispatched (standalone branch L415–431)
+  020  +0x073d  OP_144  A=1 B=0 C=0 X=0 aux=[14]  Fused operand of PC 11: R0[K14] = R1 [L950–952]; not dispatched (standalone branch L490–495)
+  021  +0x0753  OP_3  A=1 B=0 C=0 X=0 aux=[]  Fused operand of PC 11: R1 = nil [L953–955]; not dispatched (standalone branch L1232–1236)
+  022  +0x0768  OP_85  A=1 B=0 C=0 X=0 aux=[84]  Fused operand of PC 11: R0[K84] = R1 [L956–958]; not dispatched (standalone branch L1610–1611)
+  023  +0x077e  OP_4  A=1 B=0 C=0 X=0 aux=[]  R1 = nil  [L1230–1231]
+  024  +0x0793  OP_42  A=1 B=0 C=0 X=0 aux=[21]  R0[K[aux1]] = R1  [L898–901]
+  025  +0x07a9  OP_4  A=1 B=0 C=0 X=0 aux=[]  R1 = nil  [L1230–1231]
+  026  +0x07be  OP_42  A=1 B=0 C=0 X=0 aux=[63]  R0[K[aux1]] = R1  [L898–901]
+  027  +0x07d4  OP_34  A=1 B=0 C=0 X=86 aux=[]  R1 = ENV[K86]  [L887–896]
+  028  +0x07e9  OP_18  A=1 B=0 C=0 X=33 aux=[]  If not R1, jump to PC 33  [L1071–1075]
+  029  +0x07fe  OP_34  A=1 B=0 C=0 X=86 aux=[]  R1 = ENV[K86]  [L887–896]
+  030  +0x0813  OP_36  A=2 B=0 C=0 X=44 aux=[]  R2 = K44  [L887–892]
+  031  +0x0828  OP_6  A=1 B=1 C=0 X=0 aux=[]  Call R1 with 1 argument(s); copy 0 result(s) to R1 onward  [L1221–1228]
+  032  +0x083d  OP_19  A=0 B=0 C=0 X=27 aux=[]  Jump to PC 27  [L1076–1077]
+  033  +0x0852  OP_19  A=0 B=0 C=0 X=33 aux=[]  Jump to PC 33  [L1076–1077]
+  034  +0x0867  OP_19  A=0 B=0 C=0 X=34 aux=[]  Jump to PC 34  [L1076–1077]
+  035  +0x087c  OP_19  A=0 B=0 C=0 X=35 aux=[]  Jump to PC 35  [L1076–1077]
+  036  +0x0891  OP_11  A=1 B=0 C=0 X=0 aux=[]  R1 = {}  [L1117–1121]
+  037  +0x08a6  OP_31  A=2 B=0 C=0 X=4 aux=[0]  R2 = closure of prototype 4; consume capture descriptors  [L850–883]
+  038  +0x08bc  OP_42  A=2 B=1 C=0 X=0 aux=[15]  R1[K[aux1]] = R2  [L898–901]
+  039  +0x08d2  OP_31  A=2 B=0 C=0 X=2 aux=[0]  R2 = closure of prototype 2; consume capture descriptors  [L850–883]
+  040  +0x08e8  OP_42  A=2 B=1 C=0 X=0 aux=[65]  R1[K[aux1]] = R2  [L898–901]
+  041  +0x08fe  OP_38  A=1 B=2 C=0 X=0 aux=[]  Return from R1 (count encoded as 2-1, or use register top if 0)  [L960–968]
+
+Prototype 2 @ +0x0914 (9 instructions)
+  001  +0x0915  OP_19  A=0 B=0 C=0 X=1 aux=[]  Jump to PC 1  [L1076–1077]
+  002  +0x092a  OP_19  A=0 B=0 C=0 X=2 aux=[]  Jump to PC 2  [L1076–1077]
+  003  +0x093f  OP_19  A=0 B=0 C=0 X=3 aux=[]  Jump to PC 3  [L1076–1077]
+  004  +0x0954  OP_103  A=2 B=0 C=0 X=18 aux=[]  Rewrite to OP_34 and retry: R2 = ENV[K18]  [L1283–1287, 887–896]
+  005  +0x0969  OP_111  A=3 B=0 C=0 X=0 aux=[]  Rewrite to OP_30 and retry: R3 = R0  [L1433–1435, 843–849]
+  006  +0x097e  OP_30  A=4 B=1 C=0 X=0 aux=[]  R4 = R1  [L843–849]
+  007  +0x0993  OP_91  A=5 B=0 C=0 X=82 aux=[]  Rewrite to OP_34 and retry: R5 = ENV[K82]  [L1279–1282, 887–896]
+  008  +0x09a8  OP_58  A=2 B=3 C=0 X=0 aux=[]  Rewrite to OP_6 and retry: call R2 with 3 argument(s); copy 0 result(s)  [L1024–1026, 1221–1228]
+  009  +0x09bd  OP_38  A=0 B=1 C=0 X=0 aux=[]  Return from R0 (count encoded as 1-1, or use register top if 0)  [L960–968]
+
+Prototype 3 @ +0x09d3 (30 instructions)
+  001  +0x09d4  OP_11  A=0 B=0 C=0 X=0 aux=[]  R0 = {}  [L1117–1121]
+  002  +0x09e9  OP_16  A=3 B=0 C=0 X=0 aux=[]  R3 = 0 (immediate)  [L1053–1058]
+  003  +0x09fe  OP_16  A=1 B=0 C=0 X=255 aux=[]  R1 = 255 (immediate)  [L1053–1058]
+  004  +0x0a13  OP_16  A=2 B=0 C=0 X=1 aux=[]  R2 = 1 (immediate)  [L1053–1058]
+  005  +0x0a28  OP_13  A=1 B=0 C=0 X=12 aux=[]  Normalize numeric-for bounds/step/index at R1 onward; out-of-bounds jump to PC 12  [L1128–1165]
+  006  +0x0a3d  OP_23  A=0 B=0 C=0 X=0 aux=[]  Continue to the next instruction (the >=23 guard is true)  [L1090–1094]
+  007  +0x0a52  OP_30  A=5 B=3 C=0 X=0 aux=[]  R5 = R3  [L843–849]
+  008  +0x0a67  OP_39  A=4 B=0 C=0 X=0 aux=[10, 34]  R4 = ENV[K[aux1]][K[aux2]]  [L922–924]
+  009  +0x0a7e  OP_6  A=4 B=1 C=1 X=0 aux=[]  Call R4 with 1 argument(s); copy 1 result(s) to R4 onward  [L1221–1228]
+  010  +0x0a93  OP_37  A=4 B=0 C=3 X=0 aux=[]  R0[R3] = R4  [L960–970]
+  011  +0x0aa8  OP_14  A=1 B=0 C=0 X=6 aux=[]  Advance numeric-for index at R1+2 by R1+1; if in bounds jump to PC 6  [L1167–1181]
+  012  +0x0abd  OP_36  A=1 B=0 C=0 X=56 aux=[]  R1 = K56  [L887–892]
+  013  +0x0ad2  OP_244  A=0 B=0 C=0 X=0 aux=[]  Fused handler: read globals/properties, multiply and subtract using the next seven instruction records  [L766–799]
+  014  +0x0ae7  OP_187  A=2 B=0 C=0 X=43 aux=[]  Fused operand of PC 13: R2 = ENV[K43] [L779–781]; not dispatched (standalone branch L604–615)
+  015  +0x0afc  OP_40  A=6 B=0 C=0 X=0 aux=[53, 1, 78]  Fused operand of PC 13: R6 = ENV[K53][K1][K78] [L782–784]
+  016  +0x0b14  OP_104  A=5 B=6 C=0 X=0 aux=[89]  Fused operand of PC 13: R5 = R6[K89] [L785–787]
+  017  +0x0b2a  OP_2  A=6 B=0 C=0 X=0 aux=[53, 73]  Fused operand of PC 13: R6 = ENV[K53][K73] [L788–790]; not dispatched (standalone branch L1208–1212)
+  018  +0x0b41  OP_133  A=4 B=5 C=6 X=0 aux=[]  Fused operand of PC 13: R4 = R5 * R6 [L791–793]; not dispatched (standalone branch L433–442)
+  019  +0x0b56  OP_41  A=5 B=0 C=0 X=11 aux=[]  Fused operand of PC 13: R5 = ENV[K11] [L794–796]
+  020  +0x0b6b  OP_115  A=3 B=4 C=5 X=0 aux=[]  Fused operand of PC 13: R3 = R4 - R5 [L797–799]; not dispatched (standalone branch L1485–1490)
+  021  +0x0b80  OP_43  A=2 B=0 C=0 X=30 aux=[3]  If R2 equals R[aux1], jump to PC 30  [L914–920]
+  022  +0x0b96  OP_104  A=0 B=0 C=0 X=0 aux=[]  Fused handler: environment/constant reads, two closure builds and three calls using following records  [L1294–1398]
+  023  +0x0bab  OP_108  A=2 B=0 C=0 X=32 aux=[]  Fused operand of PC 22: R2 = ENV[K32] [L1297–1299]; not dispatched (standalone branch L1437–1452)
+  024  +0x0bc0  OP_66  A=3 B=0 C=0 X=94 aux=[]  Fused operand of PC 22: R3 = K94 [L1300–1302]; not dispatched (standalone branch L1532–1536)
+  025  +0x0bd5  OP_40  A=4 B=0 C=0 X=1 aux=[0]  Fused operand of PC 22: R4 = closure of prototype 1 (no captures) [L1303–1309]
+  026  +0x0beb  OP_84  A=4 B=0 C=1 X=0 aux=[]  Fused operand of PC 22: Call R4 with no arguments; copy one result to R4 [L1338–1340]; not dispatched (standalone branch L1602–1608)
+  027  +0x0c00  OP_52  A=5 B=0 C=0 X=5 aux=[0]  Fused operand of PC 22: R5 = closure of prototype 5 (no captures) [L1341–1347]; not dispatched (standalone branch L1050–1051)
+  028  +0x0c16  OP_93  A=5 B=1 C=0 X=0 aux=[]  Fused operand of PC 22: Call R5 with no arguments; keep all results and update top [L1376–1387]; not dispatched (standalone branch L1240–1246, 1265–1278)
+  029  +0x0c2b  OP_128  A=2 B=0 C=0 X=0 aux=[]  Fused operand of PC 22: Call R2 with R3 through register top; keep all results [L1388–1397]; not dispatched (standalone branch L415–420)
+  030  +0x0c40  OP_38  A=0 B=1 C=0 X=0 aux=[]  Return from R0 (count encoded as 1-1, or use register top if 0)  [L960–968]
+
+Prototype 4 @ +0x0c56 (5 instructions)
+  001  +0x0c57  OP_19  A=0 B=0 C=0 X=1 aux=[]  Jump to PC 1  [L1076–1077]
+  002  +0x0c6c  OP_19  A=0 B=0 C=0 X=2 aux=[]  Jump to PC 2  [L1076–1077]
+  003  +0x0c81  OP_19  A=0 B=0 C=0 X=3 aux=[]  Jump to PC 3  [L1076–1077]
+  004  +0x0c96  OP_34  A=0 B=0 C=0 X=82 aux=[]  R0 = ENV[K82]  [L887–896]
+  005  +0x0cab  OP_38  A=0 B=2 C=0 X=0 aux=[]  Return from R0 (count encoded as 2-1, or use register top if 0)  [L960–968]
+
+Prototype 5 @ +0x0cc1 (22 instructions)
+  001  +0x0cc2  OP_61  A=0 B=0 C=0 X=23 aux=[]  Rewrite to OP_36 and retry: R0 = K23  [L1507–1530, 887–892]
+  002  +0x0cd7  OP_36  A=1 B=0 C=0 X=57 aux=[]  R1 = K57  [L887–892]
+  003  +0x0cec  OP_188  A=4 B=0 C=0 X=1 aux=[]  Rewrite to OP_16 and retry: R4 = 1  [L604–609, 1053–1058]
+  004  +0x0d01  OP_16  A=2 B=0 C=0 X=33 aux=[]  R2 = 33 (immediate)  [L1053–1058]
+  005  +0x0d16  OP_171  A=3 B=0 C=0 X=1 aux=[]  Rewrite to OP_16 and retry: R3 = 1  [L379–382, 1053–1058]
+  006  +0x0d2b  OP_13  A=2 B=0 C=0 X=10 aux=[]  Normalize numeric-for bounds/step/index at R2 onward; out-of-bounds jump to PC 10  [L1128–1165]
+  007  +0x0d40  OP_11  A=5 B=0 C=0 X=0 aux=[]  R5 = {}  [L1117–1121]
+  008  +0x0d55  OP_238  A=5 B=1 C=4 X=0 aux=[]  Rewrite to OP_37 and retry: R1[R4] = R5  [L801–804, 960–970]
+  009  +0x0d6a  OP_14  A=2 B=0 C=0 X=7 aux=[]  Advance numeric-for index at R2+2 by R2+1; if in bounds jump to PC 7  [L1167–1181]
+  010  +0x0d7f  OP_16  A=4 B=0 C=0 X=0 aux=[]  R4 = 0 (immediate)  [L1053–1058]
+  011  +0x0d94  OP_16  A=2 B=0 C=0 X=5 aux=[]  R2 = 5 (immediate)  [L1053–1058]
+  012  +0x0da9  OP_16  A=3 B=0 C=0 X=1 aux=[]  R3 = 1 (immediate)  [L1053–1058]
+  013  +0x0dbe  OP_13  A=2 B=0 C=0 X=19 aux=[]  Normalize numeric-for bounds/step/index at R2 onward; out-of-bounds jump to PC 19  [L1128–1165]
+  014  +0x0dd3  OP_34  A=5 B=0 C=0 X=54 aux=[]  R5 = ENV[K54]  [L887–896]
+  015  +0x0de8  OP_30  A=6 B=4 C=0 X=0 aux=[]  R6 = R4  [L843–849]
+  016  +0x0dfd  OP_11  A=7 B=0 C=0 X=0 aux=[]  R7 = {}  [L1117–1121]
+  017  +0x0e12  OP_6  A=5 B=2 C=0 X=0 aux=[]  Call R5 with 2 argument(s); copy 0 result(s) to R5 onward  [L1221–1228]
+  018  +0x0e27  OP_14  A=2 B=0 C=0 X=14 aux=[]  Advance numeric-for index at R2+2 by R2+1; if in bounds jump to PC 14  [L1167–1181]
+  019  +0x0e3c  OP_19  A=0 B=0 C=0 X=19 aux=[]  Jump to PC 19  [L1076–1077]
+  020  +0x0e51  OP_19  A=0 B=0 C=0 X=20 aux=[]  Jump to PC 20  [L1076–1077]
+  021  +0x0e66  OP_19  A=0 B=0 C=0 X=21 aux=[]  Jump to PC 21  [L1076–1077]
+  022  +0x0e7b  OP_38  A=0 B=1 C=0 X=0 aux=[]  Return from R0 (count encoded as 1-1, or use register top if 0)  [L960–968]

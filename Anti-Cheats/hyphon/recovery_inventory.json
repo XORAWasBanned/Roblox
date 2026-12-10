@@ -1,0 +1,5469 @@
+{
+  "decoded_decimal_strings": [
+    {
+      "line": 47,
+      "value": "2221"
+    },
+    {
+      "line": 126,
+      "value": "getmetatable"
+    },
+    {
+      "line": 202,
+      "value": "f"
+    },
+    {
+      "line": 274,
+      "value": "gcinfo"
+    },
+    {
+      "line": 351,
+      "value": "23222132"
+    },
+    {
+      "line": 424,
+      "value": "4"
+    },
+    {
+      "line": 497,
+      "value": "debug"
+    },
+    {
+      "line": 567,
+      "value": "234232"
+    },
+    {
+      "line": 642,
+      "value": "Blud isnt decrypting this..."
+    },
+    {
+      "line": 716,
+      "value": "Chat"
+    },
+    {
+      "line": 787,
+      "value": "2332"
+    },
+    {
+      "line": 862,
+      "value": "collectgarbage"
+    },
+    {
+      "line": 937,
+      "value": "nil2"
+    },
+    {
+      "line": 1012,
+      "value": "Attempted function hijacking detected. Logged. 14"
+    },
+    {
+      "line": 1084,
+      "value": "Attempted function hijacking detected. Logged. 15"
+    },
+    {
+      "line": 1154,
+      "value": "workspace"
+    },
+    {
+      "line": 1229,
+      "value": "string"
+    },
+    {
+      "line": 1302,
+      "value": "table"
+    },
+    {
+      "line": 1374,
+      "value": "PlaceVersion"
+    },
+    {
+      "line": 1449,
+      "value": "21332"
+    },
+    {
+      "line": 1520,
+      "value": "Random"
+    },
+    {
+      "line": 1589,
+      "value": "new"
+    },
+    {
+      "line": 1662,
+      "value": "Instance"
+    },
+    {
+      "line": 1733,
+      "value": "CLIENT_PROTECTION_BREACH"
+    },
+    {
+      "line": 1808,
+      "value": "This metatable is locked"
+    },
+    {
+      "line": 1883,
+      "value": "coroutine"
+    },
+    {
+      "line": 1960,
+      "value": "22332"
+    },
+    {
+      "line": 2032,
+      "value": "GetAttribute"
+    },
+    {
+      "line": 2110,
+      "value": "Nuh uh!"
+    },
+    {
+      "line": 2186,
+      "value": "ReplicatedStorage"
+    },
+    {
+      "line": 2259,
+      "value": "random"
+    },
+    {
+      "line": 2331,
+      "value": "DockWidgetPluginGuiInfo"
+    },
+    {
+      "line": 2404,
+      "value": "task"
+    },
+    {
+      "line": 2477,
+      "value": "userdata"
+    },
+    {
+      "line": 2549,
+      "value": "2130022"
+    },
+    {
+      "line": 2621,
+      "value": "pcall"
+    },
+    {
+      "line": 2694,
+      "value": "Turned"
+    },
+    {
+      "line": 2765,
+      "value": "232832"
+    },
+    {
+      "line": 2838,
+      "value": "1"
+    },
+    {
+      "line": 2915,
+      "value": "newproxy"
+    },
+    {
+      "line": 2987,
+      "value": "clock"
+    },
+    {
+      "line": 3058,
+      "value": "wait"
+    },
+    {
+      "line": 3129,
+      "value": "game"
+    },
+    {
+      "line": 3202,
+      "value": "tonumber"
+    },
+    {
+      "line": 3274,
+      "value": "os"
+    },
+    {
+      "line": 3349,
+      "value": "22"
+    },
+    {
+      "line": 3426,
+      "value": "tick"
+    },
+    {
+      "line": 3503,
+      "value": "tostring"
+    },
+    {
+      "line": 3577,
+      "value": "math"
+    },
+    {
+      "line": 3648,
+      "value": "232`2132"
+    },
+    {
+      "line": 3718,
+      "value": "Attempted function hijacking detected. Logged. 13"
+    },
+    {
+      "line": 3793,
+      "value": "Attempted function hijacking detected. Logged."
+    },
+    {
+      "line": 3872,
+      "value": "231232"
+    },
+    {
+      "line": 3943,
+      "value": "reverse"
+    },
+    {
+      "line": 4016,
+      "value": "232d21532"
+    },
+    {
+      "line": 4087,
+      "value": "DateTime"
+    },
+    {
+      "line": 4162,
+      "value": "spawn"
+    },
+    {
+      "line": 4235,
+      "value": "GetService"
+    },
+    {
+      "line": 4310,
+      "value": "rawget"
+    },
+    {
+      "line": 4383,
+      "value": "ScreenGui"
+    },
+    {
+      "line": 4454,
+      "value": "pairs"
+    },
+    {
+      "line": 4524,
+      "value": "table"
+    },
+    {
+      "line": 4597,
+      "value": "unpack"
+    },
+    {
+      "line": 4670,
+      "value": "setmetatable"
+    },
+    {
+      "line": 4744,
+      "value": "22g2"
+    },
+    {
+      "line": 4821,
+      "value": "error"
+    },
+    {
+      "line": 4894,
+      "value": "s24342"
+    },
+    {
+      "line": 4964,
+      "value": "SharedTable"
+    },
+    {
+      "line": 5035,
+      "value": "script"
+    },
+    {
+      "line": 5112,
+      "value": "L!"
+    },
+    {
+      "line": 5188,
+      "value": "24424"
+    },
+    {
+      "line": 5263,
+      "value": "24x542"
+    },
+    {
+      "line": 5336,
+      "value": "): Not nice!"
+    },
+    {
+      "line": 6418,
+      "value": "a"
+    },
+    {
+      "line": 6491,
+      "value": "b"
+    },
+    {
+      "line": 6560,
+      "value": "c"
+    },
+    {
+      "line": 6634,
+      "value": "d"
+    },
+    {
+      "line": 6709,
+      "value": "e"
+    },
+    {
+      "line": 6782,
+      "value": "g"
+    },
+    {
+      "line": 6860,
+      "value": "h"
+    },
+    {
+      "line": 6935,
+      "value": "i"
+    },
+    {
+      "line": 7010,
+      "value": "j"
+    },
+    {
+      "line": 7085,
+      "value": "k"
+    },
+    {
+      "line": 7161,
+      "value": "l"
+    },
+    {
+      "line": 7232,
+      "value": "m"
+    },
+    {
+      "line": 7305,
+      "value": "n"
+    },
+    {
+      "line": 7378,
+      "value": "o"
+    },
+    {
+      "line": 7451,
+      "value": "p"
+    },
+    {
+      "line": 7523,
+      "value": "q"
+    },
+    {
+      "line": 7598,
+      "value": "r"
+    },
+    {
+      "line": 7670,
+      "value": "s"
+    },
+    {
+      "line": 7743,
+      "value": "t"
+    },
+    {
+      "line": 7820,
+      "value": "u"
+    },
+    {
+      "line": 7894,
+      "value": "v"
+    },
+    {
+      "line": 7968,
+      "value": "w"
+    },
+    {
+      "line": 8040,
+      "value": "x"
+    },
+    {
+      "line": 8111,
+      "value": "y"
+    },
+    {
+      "line": 8185,
+      "value": "z"
+    },
+    {
+      "line": 8256,
+      "value": "A"
+    },
+    {
+      "line": 8330,
+      "value": "B"
+    },
+    {
+      "line": 8399,
+      "value": "C"
+    },
+    {
+      "line": 8472,
+      "value": "D"
+    },
+    {
+      "line": 8548,
+      "value": "E"
+    },
+    {
+      "line": 8624,
+      "value": "G"
+    },
+    {
+      "line": 8697,
+      "value": "H"
+    },
+    {
+      "line": 8768,
+      "value": "I"
+    },
+    {
+      "line": 8841,
+      "value": "J"
+    },
+    {
+      "line": 8912,
+      "value": "K"
+    },
+    {
+      "line": 8983,
+      "value": "L"
+    },
+    {
+      "line": 9056,
+      "value": "M"
+    },
+    {
+      "line": 9131,
+      "value": "N"
+    },
+    {
+      "line": 9205,
+      "value": "O"
+    },
+    {
+      "line": 9280,
+      "value": "P"
+    },
+    {
+      "line": 9350,
+      "value": "R"
+    },
+    {
+      "line": 9422,
+      "value": "S"
+    },
+    {
+      "line": 9499,
+      "value": "T"
+    },
+    {
+      "line": 9574,
+      "value": "U"
+    },
+    {
+      "line": 9649,
+      "value": "V"
+    },
+    {
+      "line": 9722,
+      "value": "W"
+    },
+    {
+      "line": 9797,
+      "value": "X"
+    },
+    {
+      "line": 9874,
+      "value": "Y"
+    },
+    {
+      "line": 9945,
+      "value": "Z"
+    },
+    {
+      "line": 10018,
+      "value": "2"
+    },
+    {
+      "line": 10090,
+      "value": "3"
+    },
+    {
+      "line": 10167,
+      "value": "5"
+    },
+    {
+      "line": 10244,
+      "value": "6"
+    },
+    {
+      "line": 10315,
+      "value": "7"
+    },
+    {
+      "line": 10388,
+      "value": "8"
+    },
+    {
+      "line": 10458,
+      "value": "9"
+    },
+    {
+      "line": 10534,
+      "value": "0"
+    },
+    {
+      "line": 10605,
+      "value": "!"
+    },
+    {
+      "line": 10680,
+      "value": "@"
+    },
+    {
+      "line": 10756,
+      "value": "#"
+    },
+    {
+      "line": 10830,
+      "value": "$"
+    },
+    {
+      "line": 10943,
+      "value": "QUIWtiw273"
+    },
+    {
+      "line": 11023,
+      "value": "traceback"
+    },
+    {
+      "line": 11171,
+      "value": "GetServerTimeNow"
+    },
+    {
+      "line": 11254,
+      "value": "GetServerTimeNow"
+    },
+    {
+      "line": 11338,
+      "value": "RunService"
+    },
+    {
+      "line": 11414,
+      "value": "IsStudio"
+    },
+    {
+      "line": 11484,
+      "value": "RunService"
+    },
+    {
+      "line": 11568,
+      "value": "RemoteFunction"
+    },
+    {
+      "line": 11640,
+      "value": "InvokeServer"
+    },
+    {
+      "line": 11714,
+      "value": "pack"
+    },
+    {
+      "line": 11807,
+      "value": "ProximityPromptService"
+    },
+    {
+      "line": 11888,
+      "value": "LocalScript"
+    },
+    {
+      "line": 11965,
+      "value": "ProximityPromptService"
+    },
+    {
+      "line": 12130,
+      "value": "    MIT LICENSE\n\n    Copyright (c) 2013 Enrique Garc\u00eda Cota + Adam Baldwin + hanzao + Equi 4 Software\n\n    Permission is hereby granted, free of charge, to any person obtaining a\n    copy of this software and associated documentation files (the\n    \"Software\"), to deal in the Software without restriction, including\n    without limitation the rights to use, copy, modify, merge, publish,\n    distribute, sublicense, and/or sell copies of the Software, and to\n    permit persons to whom the Software is furnished to do so, subject to\n    the following conditions:\n\n    The above copyright notice and this permission notice shall be included\n    in all copies or substantial portions of the Software.\n\n    THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\n    OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\n    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\n    IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY\n    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,\n    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\n    SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n  "
+    },
+    {
+      "line": 12275,
+      "value": "abs"
+    },
+    {
+      "line": 12412,
+      "value": "abs"
+    },
+    {
+      "line": 12502,
+      "value": "abs"
+    },
+    {
+      "line": 12908,
+      "value": "++ProtectedByHyphon"
+    },
+    {
+      "line": 12984,
+      "value": "Hooks detected: "
+    },
+    {
+      "line": 13061,
+      "value": "++ProtectedByHyphon"
+    },
+    {
+      "line": 13154,
+      "value": "4820"
+    },
+    {
+      "line": 13230,
+      "value": "OnClientInvoke"
+    },
+    {
+      "line": 13311,
+      "value": "abs"
+    },
+    {
+      "line": 13396,
+      "value": "whitelist"
+    },
+    {
+      "line": 13475,
+      "value": "blacklist"
+    },
+    {
+      "line": 13554,
+      "value": "Hyphon-,"
+    },
+    {
+      "line": 13626,
+      "value": "{ Date (Data: "
+    },
+    {
+      "line": 13698,
+      "value": "GetServerTimeNow"
+    },
+    {
+      "line": 13801,
+      "value": "4820"
+    },
+    {
+      "line": 13876,
+      "value": "4820"
+    },
+    {
+      "line": 13999,
+      "value": "ProximityPromptService"
+    },
+    {
+      "line": 14079,
+      "value": "Hooked"
+    },
+    {
+      "line": 16354,
+      "value": "__index"
+    },
+    {
+      "line": 16428,
+      "value": "time"
+    },
+    {
+      "line": 16505,
+      "value": "CurrentTick"
+    },
+    {
+      "line": 16587,
+      "value": "Tablets"
+    },
+    {
+      "line": 16658,
+      "value": "LuaFunction"
+    },
+    {
+      "line": 16734,
+      "value": "SSL"
+    },
+    {
+      "line": 16804,
+      "value": "Metatable code"
+    },
+    {
+      "line": 16883,
+      "value": "Internal script tamper: "
+    },
+    {
+      "line": 17059,
+      "value": "abs"
+    },
+    {
+      "line": 17140,
+      "value": "Anti Cheat: ANTI_CONNECTION triggered, applied kick"
+    },
+    {
+      "line": 17215,
+      "value": "Kick"
+    },
+    {
+      "line": 17289,
+      "value": "Anti Cheat: Anti-Tamper triggered, applied kick."
+    },
+    {
+      "line": 17453,
+      "value": "4820"
+    },
+    {
+      "line": 17529,
+      "value": "4820"
+    },
+    {
+      "line": 17603,
+      "value": "Name"
+    },
+    {
+      "line": 17680,
+      "value": "Name"
+    },
+    {
+      "line": 17759,
+      "value": "Kick"
+    },
+    {
+      "line": 17833,
+      "value": "Anti Cheat: Anti-Tamper triggered [Error], applied kick."
+    },
+    {
+      "line": 17907,
+      "value": "Anti Cheat: ANTI_BYPASS [Error] triggered, applied kick"
+    },
+    {
+      "line": 18084,
+      "value": "Kick"
+    },
+    {
+      "line": 18158,
+      "value": "Anti Cheat: Anti-Tamper triggered 01, applied kick."
+    },
+    {
+      "line": 18323,
+      "value": "Kick"
+    },
+    {
+      "line": 18397,
+      "value": "Anti Cheat: Anti-Tamper triggered 2, applied kick."
+    },
+    {
+      "line": 18471,
+      "value": "Attempted script kill"
+    },
+    {
+      "line": 20751,
+      "value": "S/C Pact broken / Bypass detected."
+    },
+    {
+      "line": 20827,
+      "value": "abs"
+    },
+    {
+      "line": 20903,
+      "value": "GetServerTimeNow"
+    },
+    {
+      "line": 20987,
+      "value": "Communication tampering (Return)"
+    },
+    {
+      "line": 21154,
+      "value": "resume"
+    },
+    {
+      "line": 21230,
+      "value": "create"
+    },
+    {
+      "line": 21304,
+      "value": "Cancel"
+    },
+    {
+      "line": 21410,
+      "value": "Hooks detected: "
+    },
+    {
+      "line": 21709,
+      "value": "Humanoid"
+    },
+    {
+      "line": 21788,
+      "value": "HumanoidRootPart"
+    },
+    {
+      "line": 21870,
+      "value": "MemoryStoreService"
+    },
+    {
+      "line": 22093,
+      "value": "HumanoidRootPart"
+    },
+    {
+      "line": 22170,
+      "value": "BoxHandleAdornment"
+    },
+    {
+      "line": 22246,
+      "value": "ESP detected."
+    },
+    {
+      "line": 22317,
+      "value": "BoxHandleAdornment"
+    },
+    {
+      "line": 22393,
+      "value": "Highlight"
+    },
+    {
+      "line": 22473,
+      "value": "ESP detected."
+    },
+    {
+      "line": 22544,
+      "value": "Highlight"
+    },
+    {
+      "line": 24830,
+      "value": "BasePart"
+    },
+    {
+      "line": 24914,
+      "value": "Noclip detected."
+    },
+    {
+      "line": 24986,
+      "value": "False CanCollide Property"
+    },
+    {
+      "line": 25076,
+      "value": "womp"
+    },
+    {
+      "line": 25160,
+      "value": "Internal deletions occurred"
+    },
+    {
+      "line": 25255,
+      "value": "Hyphon connnection failure"
+    },
+    {
+      "line": 25334,
+      "value": "Hyphon connection ended"
+    },
+    {
+      "line": 25412,
+      "value": "Hyphon connection tampered"
+    },
+    {
+      "line": 25505,
+      "value": "Spawn"
+    },
+    {
+      "line": 25587,
+      "value": "Defer"
+    },
+    {
+      "line": 25672,
+      "value": "Delay"
+    },
+    {
+      "line": 25759,
+      "value": "coroutine.wrap"
+    },
+    {
+      "line": 25842,
+      "value": "coroutine.resume"
+    },
+    {
+      "line": 25920,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 25999,
+      "value": "__index [1]"
+    },
+    {
+      "line": 26084,
+      "value": "__index [2]"
+    },
+    {
+      "line": 26160,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 26239,
+      "value": "__index [3]"
+    },
+    {
+      "line": 26313,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 26392,
+      "value": "__index [4]"
+    },
+    {
+      "line": 26473,
+      "value": "__index [5]"
+    },
+    {
+      "line": 26551,
+      "value": "__index [6]"
+    },
+    {
+      "line": 26630,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 26709,
+      "value": "__index [7]"
+    },
+    {
+      "line": 26788,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 26867,
+      "value": "__index [8]"
+    },
+    {
+      "line": 26946,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27025,
+      "value": "__index [9]"
+    },
+    {
+      "line": 27103,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27182,
+      "value": "__index [10]"
+    },
+    {
+      "line": 27260,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27339,
+      "value": "__index [11]"
+    },
+    {
+      "line": 27416,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27495,
+      "value": "__index [12]"
+    },
+    {
+      "line": 27579,
+      "value": "__namecall [2]"
+    },
+    {
+      "line": 27662,
+      "value": "__namecall [3]"
+    },
+    {
+      "line": 27743,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27822,
+      "value": "__namecall [4]"
+    },
+    {
+      "line": 27901,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 27980,
+      "value": "__namecall [5]"
+    },
+    {
+      "line": 28054,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 28133,
+      "value": "__namecall [6]"
+    },
+    {
+      "line": 28209,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 28288,
+      "value": "gcinfo [1]"
+    },
+    {
+      "line": 28367,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 28446,
+      "value": "gcinfo [4]"
+    },
+    {
+      "line": 28531,
+      "value": "gcinfo [5]"
+    },
+    {
+      "line": 28607,
+      "value": "gcinfo [6]"
+    },
+    {
+      "line": 28686,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 28765,
+      "value": "gcinfo [7]"
+    },
+    {
+      "line": 28840,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 28919,
+      "value": "gcinfo [8]"
+    },
+    {
+      "line": 28996,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29075,
+      "value": "gcinfo [9]"
+    },
+    {
+      "line": 29158,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29237,
+      "value": "gcinfo [10]"
+    },
+    {
+      "line": 29313,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29392,
+      "value": "gcinfo [11]"
+    },
+    {
+      "line": 29468,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29547,
+      "value": "gcinfo [12]"
+    },
+    {
+      "line": 29623,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29702,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [1]"
+    },
+    {
+      "line": 29785,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 29864,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [4]"
+    },
+    {
+      "line": 29948,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [5]"
+    },
+    {
+      "line": 30028,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [6]"
+    },
+    {
+      "line": 30107,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30186,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [7]"
+    },
+    {
+      "line": 30259,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30338,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [8]"
+    },
+    {
+      "line": 30414,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30493,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [9]"
+    },
+    {
+      "line": 30573,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30652,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [10]"
+    },
+    {
+      "line": 30726,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30805,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [11]"
+    },
+    {
+      "line": 30881,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 30960,
+      "value": "LS_HIDEGLOBAL(collectgarbage) [12]"
+    },
+    {
+      "line": 31037,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 31116,
+      "value": "LS_HIDEGLOBAL(os).clock [1]"
+    },
+    {
+      "line": 31197,
+      "value": "LS_HIDEGLOBAL(os).clock [2]"
+    },
+    {
+      "line": 31277,
+      "value": "LS_HIDEGLOBAL(os).clock [3]"
+    },
+    {
+      "line": 31358,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 31437,
+      "value": "LS_HIDEGLOBAL(os).clock [4]"
+    },
+    {
+      "line": 31522,
+      "value": "LS_HIDEGLOBAL(os).clock [5]"
+    },
+    {
+      "line": 31601,
+      "value": "LS_HIDEGLOBAL(os).clock [6]"
+    },
+    {
+      "line": 31677,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 31756,
+      "value": "LS_HIDEGLOBAL(os).clock [7]"
+    },
+    {
+      "line": 31832,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 31911,
+      "value": "LS_HIDEGLOBAL(os).clock [8]"
+    },
+    {
+      "line": 31985,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 32064,
+      "value": "LS_HIDEGLOBAL(os).clock [9]"
+    },
+    {
+      "line": 32141,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 32220,
+      "value": "LS_HIDEGLOBAL(os).clock [10]"
+    },
+    {
+      "line": 32296,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 32375,
+      "value": "LS_HIDEGLOBAL(os).clock [11]"
+    },
+    {
+      "line": 32454,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 32533,
+      "value": "LS_HIDEGLOBAL(os).clock [12]"
+    },
+    {
+      "line": 32622,
+      "value": "Handshake dropped"
+    },
+    {
+      "line": 32711,
+      "value": "__namecall [7]"
+    },
+    {
+      "line": 32813,
+      "value": "__index [13]"
+    },
+    {
+      "line": 32970,
+      "value": "__namecall [4.1]"
+    },
+    {
+      "line": 33046,
+      "value": "__namecall [4]"
+    },
+    {
+      "line": 33130,
+      "value": "__index [7] "
+    },
+    {
+      "line": 33222,
+      "value": "Trying to call method on object of type: `DataModel` with incorrect arguments."
+    },
+    {
+      "line": 33298,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 33377,
+      "value": "__namecall [8]"
+    },
+    {
+      "line": 33470,
+      "value": "C stack overflow"
+    },
+    {
+      "line": 33549,
+      "value": "__namecall [9]"
+    },
+    {
+      "line": 33647,
+      "value": "__index [14]"
+    },
+    {
+      "line": 33736,
+      "value": "__index tampering detected. [4]"
+    },
+    {
+      "line": 33826,
+      "value": "__index tampering detected. experimental [5]"
+    },
+    {
+      "line": 33910,
+      "value": "__index tampering detected. [6]"
+    },
+    {
+      "line": 33992,
+      "value": "__index tampering detected. [8]"
+    },
+    {
+      "line": 34072,
+      "value": "Math library manipulation detected. [1] "
+    },
+    {
+      "line": 34151,
+      "value": "Math library manipulation detected. [2] "
+    },
+    {
+      "line": 34234,
+      "value": "Math library manipulation detected. [3] "
+    },
+    {
+      "line": 34328,
+      "value": "__index [1.1]"
+    },
+    {
+      "line": 34403,
+      "value": "__index [1.2]"
+    },
+    {
+      "line": 34486,
+      "value": "__index [2]"
+    },
+    {
+      "line": 34566,
+      "value": "__newindex [1.1]"
+    },
+    {
+      "line": 34645,
+      "value": "__newindex [1.2]"
+    },
+    {
+      "line": 34728,
+      "value": "__newindex [2.1]"
+    },
+    {
+      "line": 34806,
+      "value": "__newindex [2.2]"
+    },
+    {
+      "line": 34893,
+      "value": "Math library manipulation detected. [4] (huge/pi)"
+    },
+    {
+      "line": 34993,
+      "value": "Anti_Hook triggered"
+    },
+    {
+      "line": 35079,
+      "value": "__index"
+    },
+    {
+      "line": 35172,
+      "value": "Spoofed metatable"
+    },
+    {
+      "line": 35249,
+      "value": "Spoofed metatable x2"
+    },
+    {
+      "line": 35325,
+      "value": "Spoofed metatable x3"
+    },
+    {
+      "line": 35401,
+      "value": "Spoofed metatable x4"
+    },
+    {
+      "line": 35479,
+      "value": "Fenv spoofing"
+    },
+    {
+      "line": 35556,
+      "value": "Fenv spoofing x3"
+    },
+    {
+      "line": 35633,
+      "value": "Env tampering [2]"
+    },
+    {
+      "line": 35810,
+      "value": "__call [2]"
+    },
+    {
+      "line": 35896,
+      "value": "__call [3]"
+    },
+    {
+      "line": 36057,
+      "value": "hookmetamethod [1]:"
+    },
+    {
+      "line": 36136,
+      "value": "hookmetamethod [2]:"
+    },
+    {
+      "line": 36232,
+      "value": "Stack size changed. [1.1] ("
+    },
+    {
+      "line": 36311,
+      "value": "Stack size changed. [2.1] ("
+    },
+    {
+      "line": 36391,
+      "value": "Stack size changed. [3.1] ("
+    },
+    {
+      "line": 36467,
+      "value": "Stack size changed. [3.1] ("
+    },
+    {
+      "line": 36556,
+      "value": "Stack size changed. [1.2] ("
+    },
+    {
+      "line": 36635,
+      "value": "Stack size changed. [2.2] ("
+    },
+    {
+      "line": 36710,
+      "value": "Stack size changed. [3.2] ("
+    },
+    {
+      "line": 36788,
+      "value": "Stack size changed. [3.2] ("
+    },
+    {
+      "line": 36870,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 36952,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37044,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37124,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37204,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37283,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37370,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37449,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37529,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37609,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37688,
+      "value": "Improper hook detected."
+    },
+    {
+      "line": 37790,
+      "value": "Game MT hooks"
+    },
+    {
+      "line": 37869,
+      "value": "Folder"
+    },
+    {
+      "line": 37942,
+      "value": "UserInputService"
+    },
+    {
+      "line": 38021,
+      "value": "UserInputService"
+    },
+    {
+      "line": 38169,
+      "value": "BasePart"
+    },
+    {
+      "line": 38288,
+      "value": "CFrame"
+    },
+    {
+      "line": 38375,
+      "value": "Tween Teleport"
+    },
+    {
+      "line": 38446,
+      "value": "HRP CFrame Modified 2"
+    },
+    {
+      "line": 38716,
+      "value": "Type 4"
+    },
+    {
+      "line": 38858,
+      "value": "stack overflow"
+    },
+    {
+      "line": 38935,
+      "value": "Stack size changed. [4] ("
+    },
+    {
+      "line": 39024,
+      "value": "stack overflow"
+    },
+    {
+      "line": 39101,
+      "value": "Stack size changed. [5] ("
+    },
+    {
+      "line": 39183,
+      "value": "stack overflow"
+    },
+    {
+      "line": 39260,
+      "value": "Stack size changed. [6] ("
+    },
+    {
+      "line": 39337,
+      "value": "Stack size changed. [7] ("
+    },
+    {
+      "line": 39411,
+      "value": "Stack size changed. [8] ("
+    },
+    {
+      "line": 39489,
+      "value": "Stack size changed. [9] ("
+    },
+    {
+      "line": 39575,
+      "value": "Stack size changed. [10] ("
+    },
+    {
+      "line": 39661,
+      "value": "stack overflow"
+    },
+    {
+      "line": 39738,
+      "value": "Stack size changed. [12] ("
+    },
+    {
+      "line": 39823,
+      "value": "Stack size changed. [13] ("
+    },
+    {
+      "line": 39906,
+      "value": "Stack size changed. [15] ("
+    },
+    {
+      "line": 40078,
+      "value": "time"
+    },
+    {
+      "line": 40169,
+      "value": "SetAttribute"
+    },
+    {
+      "line": 40483,
+      "value": "Hyphon"
+    },
+    {
+      "line": 40562,
+      "value": "Hypho1n"
+    },
+    {
+      "line": 40641,
+      "value": "0x9222283"
+    }
+  ],
+  "unresolved_decoders": [],
+  "renamed_aliases": {
+    "p1": "tableCreateKey",
+    "p2": "hookFunctionKey",
+    "p3": "stringMethodCarrier",
+    "p4": "isLuaClosure",
+    "p5": "encodedUnusedString",
+    "p6": "getCurrentEnvironment",
+    "p7": "encodedRightShiftKey",
+    "p8": "concatenateArray",
+    "p_u_9": "stringCharKey",
+    "p10": "getGcKey",
+    "p11": "encodedXorKey",
+    "p_u_12": "decoderPadding",
+    "p13": "stringByteKey",
+    "p14": "tableConcatKey",
+    "p15": "encodedBitLibraryKey",
+    "p16": "tableFunctions",
+    "p17": "tableLibrary",
+    "p18": "stringSubKey",
+    "v_u_20": "createArray",
+    "v22": "environment",
+    "v_u_31": "gcFilteredObjects",
+    "v_u_32": "bitXor",
+    "v_u_33": "bitRightShift",
+    "v_u_34": "substring",
+    "v_u_35": "character",
+    "v_u_38": "opaqueOne",
+    "v39": "getGarbageCollectedObjects",
+    "v40": "hookFunction",
+    "v_u_41": "originalGetGc",
+    "v42": "gcObjects",
+    "v43": "objectIndex",
+    "v_u_975": "dataModel",
+    "v_u_1629": "initialLocalPlayer",
+    "v_u_3378": "clearClientStatus",
+    "v_u_5359": "reportDetection",
+    "p5330": "detectionReason",
+    "p5331": "detectionDetail",
+    "p5332": "skipLocalResponse",
+    "v5354": "formattedDetail",
+    "v_u_5355": "detectionMessage",
+    "p9653": "prefixedText",
+    "v9654": "base64Text",
+    "p9655": "base64Character",
+    "v9656": "alphabetIndex",
+    "v9657": "encodedBits",
+    "v9658": "bitIndex",
+    "p9659": "bitGroup",
+    "v9660": "byteValue",
+    "v9661": "byteBitIndex",
+    "p5495": "inputWithPrefix",
+    "v5496": "unprefixedBase64",
+    "p5497": "alphabetCharacter",
+    "v5498": "alphabetPosition",
+    "v5499": "sixBits",
+    "v5500": "alphabetBitIndex",
+    "p5501": "bitsForByte",
+    "v5502": "decodedByte",
+    "v5503": "decodedBitIndex",
+    "v4142": "vmSetupState",
+    "v4152": "constantCount",
+    "v4203": "vmInstructions",
+    "v4205": "vmInstructionPointer",
+    "v4208": "vmInstruction",
+    "v4213": "vmOpcode",
+    "v4337": "constantTag",
+    "v4973": "vmSecondSetupState",
+    "v4185": "prototypeIndex",
+    "v4186": "prototypeReadState",
+    "v4188": "prototype",
+    "v4189": "instructionCount",
+    "v4190": "instructionIndex",
+    "v4191": "instructionReadState",
+    "v4192": "instructionFields",
+    "v4193": "extraOperands",
+    "v_u_108": "debugFunctionSelector",
+    "v_u_433": "tableTypeName",
+    "v_u_455": "placeVersionKey",
+    "v_u_521": "constructorKey",
+    "v_u_694": "replicatedStorageName",
+    "v_u_715": "randomKey",
+    "v_u_931": "clockKey",
+    "v_u_953": "waitKey",
+    "v_u_1214": "reverseKey",
+    "v_u_1280": "spawnKey",
+    "v_u_1302": "getServiceKey",
+    "v_u_1346": "screenGuiClass",
+    "v_u_1628": "traceMarker",
+    "v_u_1654": "replicatedStorage",
+    "v_u_1656": "hashWithClientSalt",
+    "v_u_1658": "factorial",
+    "v_u_1666": "encodeClientMessage",
+    "v_u_1667": "decodeClientMessage",
+    "v_u_1668": "observedIndexFunction",
+    "v_u_1669": "observedNamecallFunction",
+    "v_u_1670": "observedNewindexFunction",
+    "v_u_1671": "indexProbeError",
+    "v_u_1672": "namecallProbeError",
+    "v_u_1673": "newindexProbeError",
+    "v1674": "probeInvalidIndex",
+    "v1676": "recordIndexProbe",
+    "v1677": "probeInvalidNamecall",
+    "v1679": "recordNamecallProbe",
+    "v1680": "probeInvalidAssignment",
+    "v1682": "recordAssignmentProbe",
+    "v1811": "randomGenerator",
+    "v_u_1812": "handshakeNonce",
+    "v_u_1813": "remoteAuthToken",
+    "v_u_1862": "trackedValues",
+    "v_u_1863": "clientHashSalt",
+    "v_u_3181": "trackValue",
+    "v_u_3182": "stallClient",
+    "v_u_3189": "decodeAlphabet",
+    "v_u_3377": "invokeServer",
+    "v_u_3467": "messageDigest",
+    "v_u_3740": "messageCipherSeed",
+    "v_u_3741": "byteInverseTable",
+    "v3772": "encodeMessageBytes",
+    "v3824": "decodeMessageBytes",
+    "v_u_3826": "clientRemote",
+    "v_u_5360": "lastRenderClock",
+    "v_u_5361": "playerListCallerScriptName",
+    "v_u_5362": "backpackCallerScriptName",
+    "v_u_5418": "handshakePlayer",
+    "v_u_5419": "handshakeProbeRemote",
+    "v_u_5494": "readGarbageCollectorCount",
+    "v_u_86": "envGetmetatable",
+    "v_u_130": "envGcinfo",
+    "v_u_195": "envDebug",
+    "v_u_304": "envCollectgarbage",
+    "v_u_390": "envWorkspace",
+    "v_u_412": "envString",
+    "v499": "envRandom",
+    "v_u_543": "envInstance",
+    "v_u_609": "envCoroutine",
+    "v737": "envDockWidgetPluginGuiInfo",
+    "v_u_759": "envTask",
+    "v_u_822": "envPcall",
+    "v_u_909": "envNewproxy",
+    "v_u_996": "envTonumber",
+    "v_u_1018": "envOs",
+    "v_u_1062": "envTick",
+    "v_u_1083": "envTostring",
+    "v_u_1105": "envMath",
+    "v1258": "envDateTime",
+    "v_u_1324": "envRawget",
+    "v_u_1367": "envPairs",
+    "v_u_1389": "envTable",
+    "v_u_1411": "envUnpack",
+    "v_u_1432": "envSetmetatable",
+    "v_u_1476": "envError",
+    "v1519": "envSharedTable",
+    "v_u_1541": "envScript",
+    "v_u_5363": "guiService",
+    "v5364": "runService"
+  },
+  "vm_hex_blobs": [
+    {
+      "line": 14262,
+      "bytes": 3729,
+      "sha256": "aaf40b96cfe137847c4696cdedc0ab849d3bcaac58e459193b72208d85603773",
+      "printable_runs": [
+        "Players'",
+        "__concat'",
+        "setmetatable'",
+        "table'",
+        "encode'",
+        "pcall'!__PRIVATE__IB__CRASH_PREVENTION__'",
+        "game'",
+        "gBits64'",
+        "string'",
+        "SSD2'",
+        "decrypt'",
+        "error'",
+        "__index'",
+        "Vargs'",
+        "gBits32'",
+        "__PRIVATE__IB__RAWSET__'",
+        "Args'",
+        "loadstring'",
+        "getrawmetatable'",
+        "__namecall'",
+        "C259C0AD6DC023A38440F6019EFCA0010CACBF6ACD01551E9B9A0737809A6C7FCED2C8969A35EB35C5D19BD6CDF3BA5A4FE3FBA0BC843CB79E07E2A503F04694'",
+        "Chunk'!https://api.ipify.org?format=json'",
+        "getrawmetatable'",
+        "debug'",
+        "pcall'",
+        "unpack'",
+        "__instr__'",
+        "gBits8'",
+        "__PRIVATE__IB__SETMETATABLE__'",
+        "string'",
+        "char'",
+        "error'",
+        "math'",
+        "getmetatable'",
+        "char'",
+        "gSizet'",
+        "gmatch'",
+        "Name'",
+        "SSD1'",
+        "stop analyzing my software now pls. i will sue you if u keep going.",
+        "stop analyzing my software now pls. i will sue you if u keep going. - memcorrupt",
+        "stop analyzing my software now pls. i will sue you if u keep going. - memcorrupt",
+        "gInt'",
+        "tostring'",
+        " byte'",
+        "rawset'",
+        "tonumber'",
+        "assert'",
+        "game'",
+        "__PRIVATE__IB__SETFENV__'",
+        "assert",
+        "A'!__PRIVATE__IB__REQUEST_UPVALUES__'",
+        "select'",
+        "workspace'",
+        "encrypt'",
+        "tostring'",
+        "rawset'",
+        "getmetatable'",
+        "sizeof'",
+        "__newindex'",
+        "require'$__PRIVATE__IB__REQUEST_ENVIRONMENT__'",
+        "rawget'",
+        "OpargR'",
+        "Stack'",
+        "whitelisted'",
+        "PlaceVersion'",
+        "HttpGet'",
+        "gsub'",
+        "type'",
+        "rawget'",
+        "LocalPlayer'",
+        "load'",
+        "constants'",
+        "getfenv'$__PRIVATE__IB__VARARG_EXPR_WRAPPER__'",
+        "__init__'",
+        "__const__'",
+        "print'",
+        "coroutine'",
+        "typeof'",
+        "UserId'",
+        "pairs'",
+        "gString'",
+        "Decode'",
+        "__PRIVATE__IB__REQUEST_STACK__'",
+        "assert"
+      ],
+      "variant": 1,
+      "constant_pool": [
+        {
+          "offset": 1,
+          "tag": 39,
+          "kind": "string",
+          "value": "Players"
+        },
+        {
+          "offset": 10,
+          "tag": 39,
+          "kind": "string",
+          "value": "__concat"
+        },
+        {
+          "offset": 20,
+          "tag": 39,
+          "kind": "string",
+          "value": "setmetatable"
+        },
+        {
+          "offset": 34,
+          "tag": 39,
+          "kind": "string",
+          "value": "table"
+        },
+        {
+          "offset": 41,
+          "tag": 39,
+          "kind": "string",
+          "value": "encode"
+        },
+        {
+          "offset": 49,
+          "tag": 39,
+          "kind": "string",
+          "value": "pcall"
+        },
+        {
+          "offset": 56,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__CRASH_PREVENTION__"
+        },
+        {
+          "offset": 91,
+          "tag": 39,
+          "kind": "string",
+          "value": "game"
+        },
+        {
+          "offset": 97,
+          "tag": 39,
+          "kind": "string",
+          "value": "gBits64"
+        },
+        {
+          "offset": 106,
+          "tag": 39,
+          "kind": "string",
+          "value": "string"
+        },
+        {
+          "offset": 114,
+          "tag": 39,
+          "kind": "string",
+          "value": "SSD2"
+        },
+        {
+          "offset": 120,
+          "tag": 39,
+          "kind": "string",
+          "value": "decrypt"
+        },
+        {
+          "offset": 129,
+          "tag": 39,
+          "kind": "string",
+          "value": "len"
+        },
+        {
+          "offset": 134,
+          "tag": 39,
+          "kind": "string",
+          "value": "error"
+        },
+        {
+          "offset": 141,
+          "tag": 39,
+          "kind": "string",
+          "value": "__index"
+        },
+        {
+          "offset": 150,
+          "tag": 39,
+          "kind": "string",
+          "value": "Vargs"
+        },
+        {
+          "offset": 157,
+          "tag": 39,
+          "kind": "string",
+          "value": "gBits32"
+        },
+        {
+          "offset": 166,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__RAWSET__"
+        },
+        {
+          "offset": 191,
+          "tag": 39,
+          "kind": "string",
+          "value": "Args"
+        },
+        {
+          "offset": 197,
+          "tag": 39,
+          "kind": "string",
+          "value": "loadstring"
+        },
+        {
+          "offset": 209,
+          "tag": 39,
+          "kind": "string",
+          "value": "getrawmetatable"
+        },
+        {
+          "offset": 226,
+          "tag": 39,
+          "kind": "string",
+          "value": "__namecall"
+        },
+        {
+          "offset": 238,
+          "tag": 39,
+          "kind": "string",
+          "value": "C259C0AD6DC023A38440F6019EFCA0010CACBF6ACD01551E9B9A0737809A6C7FCED2C8969A35EB35C5D19BD6CDF3BA5A4FE3FBA0BC843CB79E07E2A503F04694"
+        },
+        {
+          "offset": 369,
+          "tag": 39,
+          "kind": "string",
+          "value": "Chunk"
+        },
+        {
+          "offset": 376,
+          "tag": 39,
+          "kind": "string",
+          "value": "https://api.ipify.org?format=json"
+        },
+        {
+          "offset": 411,
+          "tag": 39,
+          "kind": "string",
+          "value": "getrawmetatable"
+        },
+        {
+          "offset": 428,
+          "tag": 39,
+          "kind": "string",
+          "value": "debug"
+        },
+        {
+          "offset": 435,
+          "tag": 39,
+          "kind": "string",
+          "value": "pcall"
+        },
+        {
+          "offset": 442,
+          "tag": 39,
+          "kind": "string",
+          "value": "unpack"
+        },
+        {
+          "offset": 450,
+          "tag": 39,
+          "kind": "string",
+          "value": "__instr__"
+        },
+        {
+          "offset": 461,
+          "tag": 39,
+          "kind": "string",
+          "value": "gBits8"
+        },
+        {
+          "offset": 469,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__SETMETATABLE__"
+        },
+        {
+          "offset": 500,
+          "tag": 39,
+          "kind": "string",
+          "value": "string"
+        },
+        {
+          "offset": 508,
+          "tag": 39,
+          "kind": "string",
+          "value": "char"
+        },
+        {
+          "offset": 514,
+          "tag": 39,
+          "kind": "string",
+          "value": "error"
+        },
+        {
+          "offset": 521,
+          "tag": 39,
+          "kind": "string",
+          "value": "Key"
+        },
+        {
+          "offset": 526,
+          "tag": 39,
+          "kind": "string",
+          "value": "math"
+        },
+        {
+          "offset": 532,
+          "tag": 39,
+          "kind": "string",
+          "value": "getmetatable"
+        },
+        {
+          "offset": 546,
+          "tag": 39,
+          "kind": "string",
+          "value": "char"
+        },
+        {
+          "offset": 552,
+          "tag": 39,
+          "kind": "string",
+          "value": "gSizet"
+        },
+        {
+          "offset": 560,
+          "tag": 39,
+          "kind": "string",
+          "value": "gmatch"
+        },
+        {
+          "offset": 568,
+          "tag": 39,
+          "kind": "string",
+          "value": "Name"
+        },
+        {
+          "offset": 574,
+          "tag": 39,
+          "kind": "string",
+          "value": "SSD1"
+        },
+        {
+          "offset": 580,
+          "tag": 39,
+          "kind": "string",
+          "value": "stop analyzing my software now pls. i will sue you if u keep going.\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\tstop analyzing my software now pls. i will sue you if u keep going. - memcorrupt\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\t\u0007\t\t\t\t\t\t\t\t\t\tstop analyzing my software now pls. i will sue you if u keep going. - memcorrupt\u0007\t\t\t\t\t\t\t\t\t\t\u0007"
+        },
+        {
+          "offset": 887,
+          "tag": 39,
+          "kind": "string",
+          "value": "new"
+        },
+        {
+          "offset": 892,
+          "tag": 39,
+          "kind": "string",
+          "value": "gInt"
+        },
+        {
+          "offset": 898,
+          "tag": 39,
+          "kind": "string",
+          "value": "tostring"
+        },
+        {
+          "offset": 908,
+          "tag": 39,
+          "kind": "string",
+          "value": " byte"
+        },
+        {
+          "offset": 915,
+          "tag": 39,
+          "kind": "string",
+          "value": "syn"
+        },
+        {
+          "offset": 920,
+          "tag": 39,
+          "kind": "string",
+          "value": "rawset"
+        },
+        {
+          "offset": 928,
+          "tag": 39,
+          "kind": "string",
+          "value": "tonumber"
+        },
+        {
+          "offset": 938,
+          "tag": 39,
+          "kind": "string",
+          "value": "assert"
+        },
+        {
+          "offset": 946,
+          "tag": 39,
+          "kind": "string",
+          "value": "game"
+        },
+        {
+          "offset": 952,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__SETFENV__"
+        },
+        {
+          "offset": 978,
+          "tag": 39,
+          "kind": "string",
+          "value": "assert"
+        },
+        {
+          "offset": 986,
+          "tag": 2,
+          "kind": "number",
+          "value": 100000000.0
+        },
+        {
+          "offset": 995,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__REQUEST_UPVALUES__"
+        },
+        {
+          "offset": 1030,
+          "tag": 39,
+          "kind": "string",
+          "value": "select"
+        },
+        {
+          "offset": 1038,
+          "tag": 39,
+          "kind": "string",
+          "value": "workspace"
+        },
+        {
+          "offset": 1049,
+          "tag": 39,
+          "kind": "string",
+          "value": "encrypt"
+        },
+        {
+          "offset": 1058,
+          "tag": 39,
+          "kind": "string",
+          "value": "tostring"
+        },
+        {
+          "offset": 1068,
+          "tag": 39,
+          "kind": "string",
+          "value": "rawset"
+        },
+        {
+          "offset": 1076,
+          "tag": 39,
+          "kind": "string",
+          "value": "getmetatable"
+        },
+        {
+          "offset": 1090,
+          "tag": 39,
+          "kind": "string",
+          "value": "sizeof"
+        },
+        {
+          "offset": 1098,
+          "tag": 39,
+          "kind": "string",
+          "value": "__newindex"
+        },
+        {
+          "offset": 1110,
+          "tag": 39,
+          "kind": "string",
+          "value": "require"
+        },
+        {
+          "offset": 1119,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__REQUEST_ENVIRONMENT__"
+        },
+        {
+          "offset": 1157,
+          "tag": 39,
+          "kind": "string",
+          "value": "io"
+        },
+        {
+          "offset": 1161,
+          "tag": 39,
+          "kind": "string",
+          "value": "rawget"
+        },
+        {
+          "offset": 1169,
+          "tag": 39,
+          "kind": "string",
+          "value": "OpargR"
+        },
+        {
+          "offset": 1177,
+          "tag": 39,
+          "kind": "string",
+          "value": "Stack"
+        },
+        {
+          "offset": 1184,
+          "tag": 39,
+          "kind": "string",
+          "value": "whitelisted"
+        },
+        {
+          "offset": 1197,
+          "tag": 39,
+          "kind": "string",
+          "value": "PlaceVersion"
+        },
+        {
+          "offset": 1211,
+          "tag": 39,
+          "kind": "string",
+          "value": "HttpGet"
+        },
+        {
+          "offset": 1220,
+          "tag": 39,
+          "kind": "string",
+          "value": "gsub"
+        },
+        {
+          "offset": 1226,
+          "tag": 39,
+          "kind": "string",
+          "value": "type"
+        },
+        {
+          "offset": 1232,
+          "tag": 39,
+          "kind": "string",
+          "value": "rawget"
+        },
+        {
+          "offset": 1240,
+          "tag": 39,
+          "kind": "string",
+          "value": "LocalPlayer"
+        },
+        {
+          "offset": 1253,
+          "tag": 39,
+          "kind": "string",
+          "value": "load"
+        },
+        {
+          "offset": 1259,
+          "tag": 39,
+          "kind": "string",
+          "value": "constants"
+        },
+        {
+          "offset": 1270,
+          "tag": 39,
+          "kind": "string",
+          "value": "getfenv"
+        },
+        {
+          "offset": 1279,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__VARARG_EXPR_WRAPPER__"
+        },
+        {
+          "offset": 1317,
+          "tag": 39,
+          "kind": "string",
+          "value": "__init__"
+        },
+        {
+          "offset": 1327,
+          "tag": 39,
+          "kind": "string",
+          "value": "syn"
+        },
+        {
+          "offset": 1332,
+          "tag": 39,
+          "kind": "string",
+          "value": "__const__"
+        },
+        {
+          "offset": 1343,
+          "tag": 39,
+          "kind": "string",
+          "value": "print"
+        },
+        {
+          "offset": 1350,
+          "tag": 39,
+          "kind": "string",
+          "value": "coroutine"
+        },
+        {
+          "offset": 1361,
+          "tag": 39,
+          "kind": "string",
+          "value": "typeof"
+        },
+        {
+          "offset": 1369,
+          "tag": 39,
+          "kind": "string",
+          "value": "UserId"
+        },
+        {
+          "offset": 1377,
+          "tag": 39,
+          "kind": "string",
+          "value": "pairs"
+        },
+        {
+          "offset": 1384,
+          "tag": 39,
+          "kind": "string",
+          "value": "gString"
+        },
+        {
+          "offset": 1393,
+          "tag": 39,
+          "kind": "string",
+          "value": "os"
+        },
+        {
+          "offset": 1397,
+          "tag": 39,
+          "kind": "string",
+          "value": "Decode"
+        },
+        {
+          "offset": 1405,
+          "tag": 39,
+          "kind": "string",
+          "value": "__PRIVATE__IB__REQUEST_STACK__"
+        },
+        {
+          "offset": 1437,
+          "tag": 39,
+          "kind": "string",
+          "value": "assert"
+        }
+      ],
+      "prototypes": [
+        {
+          "index": 1,
+          "offset": 1446,
+          "next_offset": 2324,
+          "instruction_count": 41,
+          "auxiliary_operands": 15,
+          "opcode_histogram": {
+            "3": 1,
+            "4": 5,
+            "6": 1,
+            "8": 1,
+            "10": 1,
+            "11": 1,
+            "18": 1,
+            "19": 4,
+            "31": 2,
+            "34": 2,
+            "36": 2,
+            "38": 1,
+            "40": 1,
+            "42": 5,
+            "74": 1,
+            "80": 1,
+            "85": 1,
+            "90": 1,
+            "101": 1,
+            "104": 1,
+            "114": 1,
+            "116": 1,
+            "120": 1,
+            "123": 1,
+            "125": 1,
+            "130": 1,
+            "144": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 0,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 1447,
+              "opcode": 4,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 4,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 1468,
+              "opcode": 10,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 10,
+                "17": 7,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 1489,
+              "opcode": 36,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 36,
+                "17": 67,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 1510,
+              "opcode": 4,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 4,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 1531,
+              "opcode": 114,
+              "fields": {
+                "20": 0,
+                "36": [
+                  37
+                ],
+                "7": 114,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 1553,
+              "opcode": 4,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 4,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 1574,
+              "opcode": 42,
+              "fields": {
+                "20": 0,
+                "36": [
+                  92
+                ],
+                "7": 42,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 1596,
+              "opcode": 101,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 101,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 1617,
+              "opcode": 130,
+              "fields": {
+                "20": 0,
+                "36": [
+                  68
+                ],
+                "7": 130,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 10,
+              "offset": 1639,
+              "opcode": 90,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 90,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 11,
+              "offset": 1660,
+              "opcode": 40,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 40,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 12,
+              "offset": 1681,
+              "opcode": 120,
+              "fields": {
+                "20": 0,
+                "36": [
+                  10
+                ],
+                "7": 120,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 13,
+              "offset": 1703,
+              "opcode": 104,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 104,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 14,
+              "offset": 1724,
+              "opcode": 123,
+              "fields": {
+                "20": 0,
+                "36": [
+                  27
+                ],
+                "7": 123,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 15,
+              "offset": 1746,
+              "opcode": 74,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 74,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 16,
+              "offset": 1767,
+              "opcode": 80,
+              "fields": {
+                "20": 0,
+                "36": [
+                  53
+                ],
+                "7": 80,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 17,
+              "offset": 1789,
+              "opcode": 116,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 116,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 18,
+              "offset": 1810,
+              "opcode": 8,
+              "fields": {
+                "20": 0,
+                "36": [
+                  81
+                ],
+                "7": 8,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 19,
+              "offset": 1832,
+              "opcode": 125,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 125,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 20,
+              "offset": 1853,
+              "opcode": 144,
+              "fields": {
+                "20": 0,
+                "36": [
+                  14
+                ],
+                "7": 144,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 21,
+              "offset": 1875,
+              "opcode": 3,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 3,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 22,
+              "offset": 1896,
+              "opcode": 85,
+              "fields": {
+                "20": 0,
+                "36": [
+                  84
+                ],
+                "7": 85,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 23,
+              "offset": 1918,
+              "opcode": 4,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 4,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 24,
+              "offset": 1939,
+              "opcode": 42,
+              "fields": {
+                "20": 0,
+                "36": [
+                  21
+                ],
+                "7": 42,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 25,
+              "offset": 1961,
+              "opcode": 4,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 4,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 26,
+              "offset": 1982,
+              "opcode": 42,
+              "fields": {
+                "20": 0,
+                "36": [
+                  63
+                ],
+                "7": 42,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 27,
+              "offset": 2004,
+              "opcode": 34,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 34,
+                "17": 86,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 28,
+              "offset": 2025,
+              "opcode": 18,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 18,
+                "17": 33,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 29,
+              "offset": 2046,
+              "opcode": 34,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 34,
+                "17": 86,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 30,
+              "offset": 2067,
+              "opcode": 36,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 36,
+                "17": 44,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 31,
+              "offset": 2088,
+              "opcode": 6,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 6,
+                "17": 0,
+                "34": 1,
+                "31": 1
+              }
+            },
+            {
+              "pc": 32,
+              "offset": 2109,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 27,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 33,
+              "offset": 2130,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 33,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 34,
+              "offset": 2151,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 34,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 35,
+              "offset": 2172,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 35,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 36,
+              "offset": 2193,
+              "opcode": 11,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 11,
+                "17": 0,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 37,
+              "offset": 2214,
+              "opcode": 31,
+              "fields": {
+                "20": 0,
+                "36": [
+                  0
+                ],
+                "7": 31,
+                "17": 4,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 38,
+              "offset": 2236,
+              "opcode": 42,
+              "fields": {
+                "20": 0,
+                "36": [
+                  15
+                ],
+                "7": 42,
+                "17": 0,
+                "34": 1,
+                "31": 2
+              }
+            },
+            {
+              "pc": 39,
+              "offset": 2258,
+              "opcode": 31,
+              "fields": {
+                "20": 0,
+                "36": [
+                  0
+                ],
+                "7": 31,
+                "17": 2,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 40,
+              "offset": 2280,
+              "opcode": 42,
+              "fields": {
+                "20": 0,
+                "36": [
+                  65
+                ],
+                "7": 42,
+                "17": 0,
+                "34": 1,
+                "31": 2
+              }
+            },
+            {
+              "pc": 41,
+              "offset": 2302,
+              "opcode": 38,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 38,
+                "17": 0,
+                "34": 2,
+                "31": 1
+              }
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "offset": 2324,
+          "next_offset": 2515,
+          "instruction_count": 9,
+          "auxiliary_operands": 0,
+          "opcode_histogram": {
+            "19": 3,
+            "30": 1,
+            "38": 1,
+            "58": 1,
+            "91": 1,
+            "103": 1,
+            "111": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 2,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 2325,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 1,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 2346,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 2,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 2367,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 3,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 2388,
+              "opcode": 103,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 103,
+                "17": 18,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 2409,
+              "opcode": 111,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 111,
+                "17": 0,
+                "34": 0,
+                "31": 3
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 2430,
+              "opcode": 30,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 30,
+                "17": 0,
+                "34": 1,
+                "31": 4
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 2451,
+              "opcode": 91,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 91,
+                "17": 82,
+                "34": 0,
+                "31": 5
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 2472,
+              "opcode": 58,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 58,
+                "17": 0,
+                "34": 3,
+                "31": 2
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 2493,
+              "opcode": 38,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 38,
+                "17": 0,
+                "34": 1,
+                "31": 0
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "offset": 2515,
+          "next_offset": 3158,
+          "instruction_count": 30,
+          "auxiliary_operands": 11,
+          "opcode_histogram": {
+            "2": 1,
+            "6": 1,
+            "11": 1,
+            "13": 1,
+            "14": 1,
+            "16": 3,
+            "23": 1,
+            "30": 1,
+            "36": 1,
+            "37": 1,
+            "38": 1,
+            "39": 1,
+            "40": 2,
+            "41": 1,
+            "43": 1,
+            "52": 1,
+            "66": 1,
+            "84": 1,
+            "93": 1,
+            "104": 2,
+            "108": 1,
+            "115": 1,
+            "128": 1,
+            "133": 1,
+            "187": 1,
+            "244": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 0,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 2516,
+              "opcode": 11,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 11,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 2537,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 0,
+                "34": 0,
+                "31": 3
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 2558,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 255,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 2579,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 1,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 2600,
+              "opcode": 13,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 13,
+                "17": 12,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 2621,
+              "opcode": 23,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 23,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 2642,
+              "opcode": 30,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 30,
+                "17": 0,
+                "34": 3,
+                "31": 5
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 2663,
+              "opcode": 39,
+              "fields": {
+                "20": 0,
+                "36": [
+                  10,
+                  34
+                ],
+                "7": 39,
+                "17": 0,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 2686,
+              "opcode": 6,
+              "fields": {
+                "20": 1,
+                "36": [],
+                "7": 6,
+                "17": 0,
+                "34": 1,
+                "31": 4
+              }
+            },
+            {
+              "pc": 10,
+              "offset": 2707,
+              "opcode": 37,
+              "fields": {
+                "20": 3,
+                "36": [],
+                "7": 37,
+                "17": 0,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 11,
+              "offset": 2728,
+              "opcode": 14,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 14,
+                "17": 6,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 12,
+              "offset": 2749,
+              "opcode": 36,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 36,
+                "17": 56,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 13,
+              "offset": 2770,
+              "opcode": 244,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 244,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 14,
+              "offset": 2791,
+              "opcode": 187,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 187,
+                "17": 43,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 15,
+              "offset": 2812,
+              "opcode": 40,
+              "fields": {
+                "20": 0,
+                "36": [
+                  53,
+                  1,
+                  78
+                ],
+                "7": 40,
+                "17": 0,
+                "34": 0,
+                "31": 6
+              }
+            },
+            {
+              "pc": 16,
+              "offset": 2836,
+              "opcode": 104,
+              "fields": {
+                "20": 0,
+                "36": [
+                  89
+                ],
+                "7": 104,
+                "17": 0,
+                "34": 6,
+                "31": 5
+              }
+            },
+            {
+              "pc": 17,
+              "offset": 2858,
+              "opcode": 2,
+              "fields": {
+                "20": 0,
+                "36": [
+                  53,
+                  73
+                ],
+                "7": 2,
+                "17": 0,
+                "34": 0,
+                "31": 6
+              }
+            },
+            {
+              "pc": 18,
+              "offset": 2881,
+              "opcode": 133,
+              "fields": {
+                "20": 6,
+                "36": [],
+                "7": 133,
+                "17": 0,
+                "34": 5,
+                "31": 4
+              }
+            },
+            {
+              "pc": 19,
+              "offset": 2902,
+              "opcode": 41,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 41,
+                "17": 11,
+                "34": 0,
+                "31": 5
+              }
+            },
+            {
+              "pc": 20,
+              "offset": 2923,
+              "opcode": 115,
+              "fields": {
+                "20": 5,
+                "36": [],
+                "7": 115,
+                "17": 0,
+                "34": 4,
+                "31": 3
+              }
+            },
+            {
+              "pc": 21,
+              "offset": 2944,
+              "opcode": 43,
+              "fields": {
+                "20": 0,
+                "36": [
+                  3
+                ],
+                "7": 43,
+                "17": 30,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 22,
+              "offset": 2966,
+              "opcode": 104,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 104,
+                "17": 0,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 23,
+              "offset": 2987,
+              "opcode": 108,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 108,
+                "17": 32,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 24,
+              "offset": 3008,
+              "opcode": 66,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 66,
+                "17": 94,
+                "34": 0,
+                "31": 3
+              }
+            },
+            {
+              "pc": 25,
+              "offset": 3029,
+              "opcode": 40,
+              "fields": {
+                "20": 0,
+                "36": [
+                  0
+                ],
+                "7": 40,
+                "17": 1,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 26,
+              "offset": 3051,
+              "opcode": 84,
+              "fields": {
+                "20": 1,
+                "36": [],
+                "7": 84,
+                "17": 0,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 27,
+              "offset": 3072,
+              "opcode": 52,
+              "fields": {
+                "20": 0,
+                "36": [
+                  0
+                ],
+                "7": 52,
+                "17": 5,
+                "34": 0,
+                "31": 5
+              }
+            },
+            {
+              "pc": 28,
+              "offset": 3094,
+              "opcode": 93,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 93,
+                "17": 0,
+                "34": 1,
+                "31": 5
+              }
+            },
+            {
+              "pc": 29,
+              "offset": 3115,
+              "opcode": 128,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 128,
+                "17": 0,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 30,
+              "offset": 3136,
+              "opcode": 38,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 38,
+                "17": 0,
+                "34": 1,
+                "31": 0
+              }
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "offset": 3158,
+          "next_offset": 3265,
+          "instruction_count": 5,
+          "auxiliary_operands": 0,
+          "opcode_histogram": {
+            "19": 3,
+            "34": 1,
+            "38": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 0,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 3159,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 1,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 3180,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 2,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 3201,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 3,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 3222,
+              "opcode": 34,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 34,
+                "17": 82,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 3243,
+              "opcode": 38,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 38,
+                "17": 0,
+                "34": 2,
+                "31": 0
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "offset": 3265,
+          "next_offset": 3729,
+          "instruction_count": 22,
+          "auxiliary_operands": 0,
+          "opcode_histogram": {
+            "6": 1,
+            "11": 2,
+            "13": 2,
+            "14": 2,
+            "16": 4,
+            "19": 3,
+            "30": 1,
+            "34": 1,
+            "36": 1,
+            "38": 1,
+            "61": 1,
+            "171": 1,
+            "188": 1,
+            "238": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 0,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 3266,
+              "opcode": 61,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 61,
+                "17": 23,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 3287,
+              "opcode": 36,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 36,
+                "17": 57,
+                "34": 0,
+                "31": 1
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 3308,
+              "opcode": 188,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 188,
+                "17": 1,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 3329,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 33,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 3350,
+              "opcode": 171,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 171,
+                "17": 1,
+                "34": 0,
+                "31": 3
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 3371,
+              "opcode": 13,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 13,
+                "17": 10,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 3392,
+              "opcode": 11,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 11,
+                "17": 0,
+                "34": 0,
+                "31": 5
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 3413,
+              "opcode": 238,
+              "fields": {
+                "20": 4,
+                "36": [],
+                "7": 238,
+                "17": 0,
+                "34": 1,
+                "31": 5
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 3434,
+              "opcode": 14,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 14,
+                "17": 7,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 10,
+              "offset": 3455,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 0,
+                "34": 0,
+                "31": 4
+              }
+            },
+            {
+              "pc": 11,
+              "offset": 3476,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 5,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 12,
+              "offset": 3497,
+              "opcode": 16,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 16,
+                "17": 1,
+                "34": 0,
+                "31": 3
+              }
+            },
+            {
+              "pc": 13,
+              "offset": 3518,
+              "opcode": 13,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 13,
+                "17": 19,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 14,
+              "offset": 3539,
+              "opcode": 34,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 34,
+                "17": 54,
+                "34": 0,
+                "31": 5
+              }
+            },
+            {
+              "pc": 15,
+              "offset": 3560,
+              "opcode": 30,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 30,
+                "17": 0,
+                "34": 4,
+                "31": 6
+              }
+            },
+            {
+              "pc": 16,
+              "offset": 3581,
+              "opcode": 11,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 11,
+                "17": 0,
+                "34": 0,
+                "31": 7
+              }
+            },
+            {
+              "pc": 17,
+              "offset": 3602,
+              "opcode": 6,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 6,
+                "17": 0,
+                "34": 2,
+                "31": 5
+              }
+            },
+            {
+              "pc": 18,
+              "offset": 3623,
+              "opcode": 14,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 14,
+                "17": 14,
+                "34": 0,
+                "31": 2
+              }
+            },
+            {
+              "pc": 19,
+              "offset": 3644,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 19,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 20,
+              "offset": 3665,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 20,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 21,
+              "offset": 3686,
+              "opcode": 19,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 19,
+                "17": 21,
+                "34": 0,
+                "31": 0
+              }
+            },
+            {
+              "pc": 22,
+              "offset": 3707,
+              "opcode": 38,
+              "fields": {
+                "20": 0,
+                "36": [],
+                "7": 38,
+                "17": 0,
+                "34": 1,
+                "31": 0
+              }
+            }
+          ]
+        }
+      ],
+      "prototype_count_offset": 1445,
+      "parsed_bytes": 3729,
+      "evidence": {
+        "external_url_literals": 1,
+        "host_api_names": [
+          "HttpGet",
+          "UserId",
+          "loadstring",
+          "syn"
+        ]
+      }
+    },
+    {
+      "line": 20466,
+      "bytes": 1096,
+      "sha256": "ac9cbeeb0e1be0de3b4a8a75a565bc9122b4cd3be8fc0209e42efe4609be47db",
+      "printable_runs": [
+        "table",
+        "rawset",
+        "UserId",
+        "Chunk",
+        "string",
+        "encode",
+        "tostring",
+        "decrypt",
+        "tostring",
+        "getrawmetatable",
+        "__concat",
+        "sizeof",
+        "tonumber",
+        "Vargs",
+        "require",
+        "gBits64",
+        "Players",
+        " byte",
+        "__instr__",
+        "HttpGet",
+        "pairs",
+        "PlaceVersion",
+        "__init__",
+        "workspace",
+        "Decode",
+        "assert",
+        "assert",
+        "loadstring",
+        "getmetatable",
+        "gBits8",
+        "pcall",
+        "__namecall",
+        "gString",
+        "error",
+        "whitelisted",
+        "typeof",
+        "gSizet",
+        "unpack",
+        "select",
+        "encrypt",
+        "constants",
+        "gmatch",
+        "Stack",
+        "rawget",
+        "gBits32",
+        "coroutine",
+        "string",
+        "pcall0",
+        "!https://api.ipify.org?format=json",
+        "OpargR",
+        "rawget",
+        "setmetatable",
+        "assert",
+        "LocalPlayer",
+        "rawset",
+        "__const__"
+      ],
+      "variant": 2,
+      "constant_pool": [
+        {
+          "offset": 453,
+          "tag": 5,
+          "kind": "string",
+          "value": "table"
+        },
+        {
+          "offset": 460,
+          "tag": 5,
+          "kind": "string",
+          "value": "rawset"
+        },
+        {
+          "offset": 468,
+          "tag": 5,
+          "kind": "string",
+          "value": "UserId"
+        },
+        {
+          "offset": 476,
+          "tag": 5,
+          "kind": "string",
+          "value": "Chunk"
+        },
+        {
+          "offset": 483,
+          "tag": 5,
+          "kind": "string",
+          "value": "string"
+        },
+        {
+          "offset": 491,
+          "tag": 5,
+          "kind": "string",
+          "value": "encode"
+        },
+        {
+          "offset": 499,
+          "tag": 5,
+          "kind": "string",
+          "value": "tostring"
+        },
+        {
+          "offset": 509,
+          "tag": 5,
+          "kind": "string",
+          "value": "gInt"
+        },
+        {
+          "offset": 515,
+          "tag": 5,
+          "kind": "string",
+          "value": "decrypt"
+        },
+        {
+          "offset": 524,
+          "tag": 5,
+          "kind": "string",
+          "value": "DD1"
+        },
+        {
+          "offset": 529,
+          "tag": 5,
+          "kind": "string",
+          "value": "tostring"
+        },
+        {
+          "offset": 539,
+          "tag": 5,
+          "kind": "string",
+          "value": "getrawmetatable"
+        },
+        {
+          "offset": 556,
+          "tag": 5,
+          "kind": "string",
+          "value": "__concat"
+        },
+        {
+          "offset": 566,
+          "tag": 5,
+          "kind": "string",
+          "value": "sizeof"
+        },
+        {
+          "offset": 574,
+          "tag": 5,
+          "kind": "string",
+          "value": "tonumber"
+        },
+        {
+          "offset": 584,
+          "tag": 5,
+          "kind": "string",
+          "value": "Vargs"
+        },
+        {
+          "offset": 591,
+          "tag": 5,
+          "kind": "string",
+          "value": "require"
+        },
+        {
+          "offset": 600,
+          "tag": 5,
+          "kind": "string",
+          "value": "gBits64"
+        },
+        {
+          "offset": 609,
+          "tag": 5,
+          "kind": "string",
+          "value": "len"
+        },
+        {
+          "offset": 614,
+          "tag": 5,
+          "kind": "string",
+          "value": "Players"
+        },
+        {
+          "offset": 623,
+          "tag": 5,
+          "kind": "string",
+          "value": " byte"
+        },
+        {
+          "offset": 630,
+          "tag": 5,
+          "kind": "string",
+          "value": "__instr__"
+        },
+        {
+          "offset": 641,
+          "tag": 5,
+          "kind": "string",
+          "value": "HttpGet"
+        },
+        {
+          "offset": 650,
+          "tag": 5,
+          "kind": "string",
+          "value": "Args"
+        },
+        {
+          "offset": 656,
+          "tag": 5,
+          "kind": "string",
+          "value": "pairs"
+        },
+        {
+          "offset": 663,
+          "tag": 5,
+          "kind": "string",
+          "value": "PlaceVersion"
+        },
+        {
+          "offset": 677,
+          "tag": 5,
+          "kind": "string",
+          "value": "syn"
+        },
+        {
+          "offset": 682,
+          "tag": 5,
+          "kind": "string",
+          "value": "__init__"
+        },
+        {
+          "offset": 692,
+          "tag": 5,
+          "kind": "string",
+          "value": "workspace"
+        },
+        {
+          "offset": 703,
+          "tag": 5,
+          "kind": "string",
+          "value": "Decode"
+        },
+        {
+          "offset": 711,
+          "tag": 5,
+          "kind": "string",
+          "value": "assert"
+        },
+        {
+          "offset": 719,
+          "tag": 5,
+          "kind": "string",
+          "value": "assert"
+        },
+        {
+          "offset": 727,
+          "tag": 5,
+          "kind": "string",
+          "value": "loadstring"
+        },
+        {
+          "offset": 739,
+          "tag": 5,
+          "kind": "string",
+          "value": "game"
+        },
+        {
+          "offset": 745,
+          "tag": 5,
+          "kind": "string",
+          "value": "type"
+        },
+        {
+          "offset": 751,
+          "tag": 5,
+          "kind": "string",
+          "value": "getmetatable"
+        },
+        {
+          "offset": 765,
+          "tag": 5,
+          "kind": "string",
+          "value": "gBits8"
+        },
+        {
+          "offset": 773,
+          "tag": 5,
+          "kind": "string",
+          "value": "pcall"
+        },
+        {
+          "offset": 780,
+          "tag": 5,
+          "kind": "string",
+          "value": "__namecall"
+        },
+        {
+          "offset": 792,
+          "tag": 5,
+          "kind": "string",
+          "value": "gString"
+        },
+        {
+          "offset": 801,
+          "tag": 5,
+          "kind": "string",
+          "value": "Name"
+        },
+        {
+          "offset": 807,
+          "tag": 5,
+          "kind": "string",
+          "value": "error"
+        },
+        {
+          "offset": 814,
+          "tag": 5,
+          "kind": "string",
+          "value": "whitelisted"
+        },
+        {
+          "offset": 827,
+          "tag": 5,
+          "kind": "string",
+          "value": "char"
+        },
+        {
+          "offset": 833,
+          "tag": 5,
+          "kind": "string",
+          "value": "typeof"
+        },
+        {
+          "offset": 841,
+          "tag": 5,
+          "kind": "string",
+          "value": "char"
+        },
+        {
+          "offset": 847,
+          "tag": 5,
+          "kind": "string",
+          "value": "gSizet"
+        },
+        {
+          "offset": 855,
+          "tag": 5,
+          "kind": "string",
+          "value": "unpack"
+        },
+        {
+          "offset": 863,
+          "tag": 5,
+          "kind": "string",
+          "value": "select"
+        },
+        {
+          "offset": 871,
+          "tag": 5,
+          "kind": "string",
+          "value": "encrypt"
+        },
+        {
+          "offset": 880,
+          "tag": 5,
+          "kind": "string",
+          "value": "constants"
+        },
+        {
+          "offset": 891,
+          "tag": 5,
+          "kind": "string",
+          "value": "gmatch"
+        },
+        {
+          "offset": 899,
+          "tag": 5,
+          "kind": "string",
+          "value": "Stack"
+        },
+        {
+          "offset": 906,
+          "tag": 5,
+          "kind": "string",
+          "value": "rawget"
+        },
+        {
+          "offset": 914,
+          "tag": 5,
+          "kind": "string",
+          "value": "new"
+        },
+        {
+          "offset": 919,
+          "tag": 5,
+          "kind": "string",
+          "value": "gBits32"
+        },
+        {
+          "offset": 928,
+          "tag": 5,
+          "kind": "string",
+          "value": "gsub"
+        },
+        {
+          "offset": 934,
+          "tag": 5,
+          "kind": "string",
+          "value": "DD2"
+        },
+        {
+          "offset": 939,
+          "tag": 5,
+          "kind": "string",
+          "value": "coroutine"
+        },
+        {
+          "offset": 950,
+          "tag": 5,
+          "kind": "string",
+          "value": "string"
+        },
+        {
+          "offset": 958,
+          "tag": 5,
+          "kind": "string",
+          "value": "pcall"
+        },
+        {
+          "offset": 965,
+          "tag": 48,
+          "kind": "number",
+          "value": 100000000.0
+        },
+        {
+          "offset": 974,
+          "tag": 5,
+          "kind": "string",
+          "value": "https://api.ipify.org?format=json"
+        },
+        {
+          "offset": 1009,
+          "tag": 5,
+          "kind": "string",
+          "value": "OpargR"
+        },
+        {
+          "offset": 1017,
+          "tag": 5,
+          "kind": "string",
+          "value": "rawget"
+        },
+        {
+          "offset": 1025,
+          "tag": 5,
+          "kind": "string",
+          "value": "load"
+        },
+        {
+          "offset": 1031,
+          "tag": 5,
+          "kind": "string",
+          "value": "game"
+        },
+        {
+          "offset": 1037,
+          "tag": 5,
+          "kind": "string",
+          "value": "setmetatable"
+        },
+        {
+          "offset": 1051,
+          "tag": 5,
+          "kind": "string",
+          "value": "assert"
+        },
+        {
+          "offset": 1059,
+          "tag": 5,
+          "kind": "string",
+          "value": "LocalPlayer"
+        },
+        {
+          "offset": 1072,
+          "tag": 5,
+          "kind": "string",
+          "value": "rawset"
+        },
+        {
+          "offset": 1080,
+          "tag": 5,
+          "kind": "string",
+          "value": "Key"
+        },
+        {
+          "offset": 1085,
+          "tag": 5,
+          "kind": "string",
+          "value": "__const__"
+        }
+      ],
+      "prototypes": [
+        {
+          "index": 1,
+          "offset": 1,
+          "next_offset": 452,
+          "instruction_count": 21,
+          "auxiliary_operands": 8,
+          "opcode_histogram": {
+            "9": 1,
+            "11": 1,
+            "13": 2,
+            "14": 1,
+            "19": 1,
+            "21": 1,
+            "22": 1,
+            "24": 1,
+            "29": 1,
+            "32": 1,
+            "52": 1,
+            "65": 1,
+            "77": 1,
+            "81": 1,
+            "111": 1,
+            "132": 1,
+            "146": 1,
+            "180": 1,
+            "198": 1,
+            "247": 1
+          },
+          "leading_byte": null,
+          "trailing_byte": 0,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 2,
+              "opcode": 52,
+              "fields": {
+                "39": 52,
+                "7": 0,
+                "18": 0,
+                "37": 0,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 23,
+              "opcode": 13,
+              "fields": {
+                "39": 13,
+                "7": 0,
+                "18": 0,
+                "37": 3,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 44,
+              "opcode": 247,
+              "fields": {
+                "39": 247,
+                "7": 255,
+                "18": 0,
+                "37": 1,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 65,
+              "opcode": 13,
+              "fields": {
+                "39": 13,
+                "7": 1,
+                "18": 0,
+                "37": 2,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 86,
+              "opcode": 22,
+              "fields": {
+                "39": 22,
+                "7": 12,
+                "18": 0,
+                "37": 1,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 107,
+              "opcode": 24,
+              "fields": {
+                "39": 24,
+                "7": 0,
+                "18": 0,
+                "37": 0,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 128,
+              "opcode": 21,
+              "fields": {
+                "39": 21,
+                "7": 0,
+                "18": 3,
+                "37": 5,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 149,
+              "opcode": 77,
+              "fields": {
+                "39": 77,
+                "7": 0,
+                "18": 0,
+                "37": 4,
+                "1": [
+                  5,
+                  46
+                ],
+                "17": 0
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 172,
+              "opcode": 29,
+              "fields": {
+                "39": 29,
+                "7": 0,
+                "18": 1,
+                "37": 4,
+                "1": [],
+                "17": 1
+              }
+            },
+            {
+              "pc": 10,
+              "offset": 193,
+              "opcode": 9,
+              "fields": {
+                "39": 9,
+                "7": 0,
+                "18": 0,
+                "37": 4,
+                "1": [],
+                "17": 3
+              }
+            },
+            {
+              "pc": 11,
+              "offset": 214,
+              "opcode": 11,
+              "fields": {
+                "39": 11,
+                "7": 6,
+                "18": 0,
+                "37": 1,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 12,
+              "offset": 235,
+              "opcode": 19,
+              "fields": {
+                "39": 19,
+                "7": 62,
+                "18": 0,
+                "37": 1,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 13,
+              "offset": 256,
+              "opcode": 111,
+              "fields": {
+                "39": 111,
+                "7": 0,
+                "18": 0,
+                "37": 0,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 14,
+              "offset": 277,
+              "opcode": 146,
+              "fields": {
+                "39": 146,
+                "7": 0,
+                "18": 0,
+                "37": 5,
+                "1": [
+                  34,
+                  20,
+                  70
+                ],
+                "17": 0
+              }
+            },
+            {
+              "pc": 15,
+              "offset": 301,
+              "opcode": 14,
+              "fields": {
+                "39": 14,
+                "7": 0,
+                "18": 5,
+                "37": 4,
+                "1": [
+                  3
+                ],
+                "17": 0
+              }
+            },
+            {
+              "pc": 16,
+              "offset": 323,
+              "opcode": 65,
+              "fields": {
+                "39": 65,
+                "7": 0,
+                "18": 0,
+                "37": 5,
+                "1": [
+                  34,
+                  26
+                ],
+                "17": 0
+              }
+            },
+            {
+              "pc": 17,
+              "offset": 346,
+              "opcode": 81,
+              "fields": {
+                "39": 81,
+                "7": 0,
+                "18": 4,
+                "37": 3,
+                "1": [],
+                "17": 5
+              }
+            },
+            {
+              "pc": 18,
+              "offset": 367,
+              "opcode": 198,
+              "fields": {
+                "39": 198,
+                "7": 10,
+                "18": 0,
+                "37": 4,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 19,
+              "offset": 388,
+              "opcode": 180,
+              "fields": {
+                "39": 180,
+                "7": 0,
+                "18": 3,
+                "37": 2,
+                "1": [],
+                "17": 4
+              }
+            },
+            {
+              "pc": 20,
+              "offset": 409,
+              "opcode": 132,
+              "fields": {
+                "39": 132,
+                "7": 58,
+                "18": 0,
+                "37": 2,
+                "1": [],
+                "17": 0
+              }
+            },
+            {
+              "pc": 21,
+              "offset": 430,
+              "opcode": 32,
+              "fields": {
+                "39": 32,
+                "7": 0,
+                "18": 1,
+                "37": 0,
+                "1": [],
+                "17": 0
+              }
+            }
+          ]
+        }
+      ],
+      "prototype_count_offset": 0,
+      "parsed_bytes": 1096,
+      "evidence": {
+        "external_url_literals": 1,
+        "host_api_names": [
+          "HttpGet",
+          "UserId",
+          "loadstring",
+          "syn"
+        ]
+      }
+    },
+    {
+      "line": 24605,
+      "bytes": 891,
+      "sha256": "eccebe390d67c537af9e2a5d9a78f3c1b4bc342c4071493ae089c83afe2613ab",
+      "printable_runs": [],
+      "variant": 3,
+      "constant_pool": [
+        {
+          "offset": 282,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 9 bytes]"
+        },
+        {
+          "offset": 293,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 9 bytes]"
+        },
+        {
+          "offset": 304,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 12 bytes]"
+        },
+        {
+          "offset": 318,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 326,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 335,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 10 bytes]"
+        },
+        {
+          "offset": 347,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 355,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 3 bytes]"
+        },
+        {
+          "offset": 360,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 366,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 375,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 383,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 11 bytes]"
+        },
+        {
+          "offset": 396,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 3 bytes]"
+        },
+        {
+          "offset": 401,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 410,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 9 bytes]"
+        },
+        {
+          "offset": 421,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 429,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 438,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 8 bytes]"
+        },
+        {
+          "offset": 448,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 456,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 464,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 12 bytes]"
+        },
+        {
+          "offset": 478,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 484,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 15 bytes]"
+        },
+        {
+          "offset": 501,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 509,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 517,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 523,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 531,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 8 bytes]"
+        },
+        {
+          "offset": 541,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 547,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 555,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 561,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 568,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 3 bytes]"
+        },
+        {
+          "offset": 573,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 582,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 591,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 10 bytes]"
+        },
+        {
+          "offset": 603,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 3 bytes]"
+        },
+        {
+          "offset": 608,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 615,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 623,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 632,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 640,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 18 bytes]"
+        },
+        {
+          "offset": 660,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 667,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 8 bytes]"
+        },
+        {
+          "offset": 677,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 683,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 691,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 8 bytes]"
+        },
+        {
+          "offset": 701,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 10 bytes]"
+        },
+        {
+          "offset": 713,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 10 bytes]"
+        },
+        {
+          "offset": 725,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 732,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 740,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 748,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 756,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 8 bytes]"
+        },
+        {
+          "offset": 766,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 774,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 782,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 9 bytes]"
+        },
+        {
+          "offset": 793,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 799,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 806,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 813,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 9 bytes]"
+        },
+        {
+          "offset": 824,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 7 bytes]"
+        },
+        {
+          "offset": 833,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 839,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 847,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 854,
+          "tag": 16,
+          "kind": "number",
+          "value": 15124180230.0
+        },
+        {
+          "offset": 863,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 6 bytes]"
+        },
+        {
+          "offset": 871,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        },
+        {
+          "offset": 878,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 4 bytes]"
+        },
+        {
+          "offset": 884,
+          "tag": 43,
+          "kind": "string",
+          "value": "[encoded string: 5 bytes]"
+        }
+      ],
+      "prototypes": [
+        {
+          "index": 1,
+          "offset": 1,
+          "next_offset": 281,
+          "instruction_count": 13,
+          "auxiliary_operands": 5,
+          "opcode_histogram": {
+            "4": 1,
+            "6": 2,
+            "7": 1,
+            "10": 1,
+            "16": 1,
+            "17": 1,
+            "22": 1,
+            "24": 1,
+            "27": 1,
+            "128": 1,
+            "156": 1,
+            "200": 1
+          },
+          "leading_byte": 0,
+          "trailing_byte": null,
+          "instructions": [
+            {
+              "pc": 1,
+              "offset": 3,
+              "opcode": 128,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 145,
+                "31": 0,
+                "24": 128
+              }
+            },
+            {
+              "pc": 2,
+              "offset": 24,
+              "opcode": 22,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 45,
+                "24": 22
+              }
+            },
+            {
+              "pc": 3,
+              "offset": 45,
+              "opcode": 24,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 2,
+                "31": 36,
+                "24": 24
+              }
+            },
+            {
+              "pc": 4,
+              "offset": 66,
+              "opcode": 6,
+              "fields": {
+                "23": [
+                  48
+                ],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 0,
+                "24": 6
+              }
+            },
+            {
+              "pc": 5,
+              "offset": 88,
+              "opcode": 16,
+              "fields": {
+                "23": [],
+                "32": 1,
+                "8": 2,
+                "40": 0,
+                "31": 0,
+                "24": 16
+              }
+            },
+            {
+              "pc": 6,
+              "offset": 109,
+              "opcode": 6,
+              "fields": {
+                "23": [
+                  42
+                ],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 0,
+                "24": 6
+              }
+            },
+            {
+              "pc": 7,
+              "offset": 131,
+              "opcode": 156,
+              "fields": {
+                "23": [],
+                "32": 1,
+                "8": 1,
+                "40": 0,
+                "31": 0,
+                "24": 156
+              }
+            },
+            {
+              "pc": 8,
+              "offset": 152,
+              "opcode": 7,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 13,
+                "24": 7
+              }
+            },
+            {
+              "pc": 9,
+              "offset": 173,
+              "opcode": 200,
+              "fields": {
+                "23": [
+                  45,
+                  14
+                ],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 0,
+                "24": 200
+              }
+            },
+            {
+              "pc": 10,
+              "offset": 196,
+              "opcode": 4,
+              "fields": {
+                "23": [
+                  66
+                ],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 13,
+                "24": 4
+              }
+            },
+            {
+              "pc": 11,
+              "offset": 218,
+              "opcode": 17,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 0,
+                "24": 17
+              }
+            },
+            {
+              "pc": 12,
+              "offset": 239,
+              "opcode": 27,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 0,
+                "40": 0,
+                "31": 64,
+                "24": 27
+              }
+            },
+            {
+              "pc": 13,
+              "offset": 260,
+              "opcode": 10,
+              "fields": {
+                "23": [],
+                "32": 0,
+                "8": 1,
+                "40": 0,
+                "31": 0,
+                "24": 10
+              }
+            }
+          ]
+        }
+      ],
+      "prototype_count_offset": 0,
+      "parsed_bytes": 891,
+      "evidence": {
+        "external_url_literals": 0,
+        "host_api_names": []
+      }
+    }
+  ]
+}
