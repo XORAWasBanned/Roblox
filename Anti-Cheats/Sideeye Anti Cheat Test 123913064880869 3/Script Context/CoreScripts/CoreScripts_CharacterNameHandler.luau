@@ -1,2 +1,0 @@
--- Path: Script Context.CoreScripts/CharacterNameHandler
--- missing argument #1 to 'base64_encode' (string expected)
