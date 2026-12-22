@@ -1,2 +1,0 @@
--- Path: CoreGui.RobloxGui.CoreScripts/SocialContextToast
--- missing argument #1 to 'base64_encode' (string expected)

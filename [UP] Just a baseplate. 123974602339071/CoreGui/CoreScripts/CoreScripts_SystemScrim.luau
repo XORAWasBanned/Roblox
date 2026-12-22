@@ -1,2 +1,0 @@
--- Path: CoreGui.RobloxGui.CoreScripts/SystemScrim
--- missing argument #1 to 'base64_encode' (string expected)
