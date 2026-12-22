@@ -1,2 +1,0 @@
--- Path: Script Context.CoreScripts/CharacterNameHandler
--- nil

@@ -1,1 +1,0 @@
-game:GetService("GameDownloaderService"):DownloadGame(game.GameId)
